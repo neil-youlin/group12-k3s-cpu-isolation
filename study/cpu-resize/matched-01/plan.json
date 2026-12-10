@@ -1,0 +1,73 @@
+{
+  "cases": [
+    [
+      "a",
+      "PO-104",
+      "FD"
+    ],
+    [
+      "b",
+      "PO-208",
+      "DF"
+    ],
+    [
+      "a",
+      "PO-315",
+      "DF"
+    ],
+    [
+      "b",
+      "PO-104",
+      "FD"
+    ],
+    [
+      "a",
+      "PO-208",
+      "FD"
+    ],
+    [
+      "b",
+      "PO-315",
+      "DF"
+    ]
+  ],
+  "F": "fixed 500m",
+  "D": "same 500m at arrival, relax at model calls, confirm 500m before tools",
+  "window_s": 18,
+  "lead_s": 1,
+  "deadline_s": 30,
+  "preflight": {
+    "profile": "native",
+    "complete": true,
+    "identities_unchanged": true,
+    "continuous_hash_work": true,
+    "reported_status_matches": true,
+    "effective_latency_s": {
+      "3": [
+        0.158108952,
+        0.137316695,
+        0.122399213
+      ],
+      "500m": [
+        0.223156651,
+        0.186723102,
+        0.272691614
+      ]
+    },
+    "rates_chunks_s": {
+      "3": [
+        1386.875,
+        1387.5,
+        1371.25
+      ],
+      "500m": [
+        231.61290322580643,
+        238.70967741935482,
+        227.74193548387098
+      ]
+    },
+    "fast_enough": true,
+    "proceed": true
+  },
+  "model_replay": false
+}

@@ -1,0 +1,2414 @@
+{
+  "initial_rv": {
+    "pods": "6179",
+    "sandboxes": "6180",
+    "sandboxclaims": "6180"
+  },
+  "errors": [],
+  "events": [
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6194",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228324316077460,
+      "kind": "sandboxclaims",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6195",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228324319366401,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6196",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228324324728652,
+      "kind": "sandboxes",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6197",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228324331825751,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "SandboxNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6198",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": null,
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228324338272605,
+      "kind": "pods",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6201",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228324354378146,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "Unknown",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "PodSchedulingUnknown"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6200",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228324359841042,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6203",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228324370697200,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6204",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228324376601229,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6211",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228326706219227,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6212",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228326715319584,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6213",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228326720721576,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6214",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228326874422516,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6215",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228326881184505,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6216",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228326885402506,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6217",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228326888851249,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000137",
+      "rv": "6225",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-123bdac97f18",
+      "ns": 228331340567116,
+      "kind": "sandboxclaims",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000138",
+      "rv": "6226",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000137",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228331364341916,
+      "kind": "sandboxes",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6227",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228331371751845,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6229",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228331383052628,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:52Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6236",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228333602027079,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6237",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228333720495288,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-123bdac97f18",
+      "uid": "00000000-0000-4000-8000-000000000136",
+      "rv": "6238",
+      "created": "2026-12-02T18:27:50Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-123bdac97f18",
+      "owner_uid": "00000000-0000-4000-8000-000000000138",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228333722991711,
+      "kind": "pods",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:27:59Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:27:50Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6246",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228338218657713,
+      "kind": "sandboxclaims",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6247",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228338221840072,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6248",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228338228596892,
+      "kind": "sandboxes",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6251",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228338235036622,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "SandboxNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6249",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": null,
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228338237273716,
+      "kind": "pods",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6252",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228338237376736,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6253",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228338267339759,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "Unknown",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "PodSchedulingUnknown"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6254",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228338267457236,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6257",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228338272805588,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6256",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228338273041520,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6263",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228339729133063,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6264",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228339736615211,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6265",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228339742516097,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6266",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228339900830563,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6267",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228339907662466,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6268",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228339912089020,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6269",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228339915749529,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013a",
+      "rv": "6277",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-a28906225912",
+      "ns": 228344276486835,
+      "kind": "sandboxclaims",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-00000000013b",
+      "rv": "6278",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013a",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228344285734771,
+      "kind": "sandboxes",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6279",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228344292209982,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6281",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228344301782901,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:05Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6286",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228346477519903,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6288",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228346751632313,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-a28906225912",
+      "uid": "00000000-0000-4000-8000-000000000139",
+      "rv": "6289",
+      "created": "2026-12-02T18:28:04Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-a28906225912",
+      "owner_uid": "00000000-0000-4000-8000-00000000013b",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228346753739218,
+      "kind": "pods",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:12Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:04Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6299",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228352323635548,
+      "kind": "sandboxclaims",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6300",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228352323667467,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6301",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228352330037563,
+      "kind": "sandboxes",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6302",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": null,
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228352334358095,
+      "kind": "pods",
+      "event": "ADDED",
+      "conditions": []
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6304",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228352338457711,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "SandboxNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6305",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228352341524688,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6307",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228352364718529,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "Unknown",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "PodSchedulingUnknown"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6308",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Pending",
+      "assigned": null,
+      "bound": null,
+      "ns": 228352367473584,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6309",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228352369226521,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6310",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228352377224185,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6316",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228353758866590,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "ContainersNotReady"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6317",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228353781629914,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6318",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": false,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228353792732061,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "DependenciesNotReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6319",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228353933662357,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6320",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228353940085813,
+      "kind": "sandboxes",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6321",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228353943733401,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6322",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228353955910723,
+      "kind": "sandboxclaims",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000134",
+      "rv": "6327",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": null,
+      "owner_name": null,
+      "owner_uid": null,
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": "cpu-78e9b4534d54",
+      "ns": 228358403140178,
+      "kind": "sandboxclaims",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000135",
+      "rv": "6328",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": false,
+      "owner_kind": "SandboxClaim",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000134",
+      "ready": true,
+      "node": null,
+      "phase": null,
+      "assigned": null,
+      "bound": null,
+      "ns": 228358415379102,
+      "kind": "sandboxes",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "Suspended",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "NotSuspended"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z",
+          "reason": "PodScheduled"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z",
+          "reason": "DependenciesReady"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6329",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228358420524069,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6331",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": true,
+      "node": "sandbox-k3s",
+      "phase": "Running",
+      "assigned": null,
+      "bound": null,
+      "ns": 228358433031612,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:19Z"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6337",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228360626111646,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6338",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228360785435074,
+      "kind": "pods",
+      "event": "MODIFIED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    },
+    {
+      "name": "cpu-78e9b4534d54",
+      "uid": "00000000-0000-4000-8000-000000000133",
+      "rv": "6339",
+      "created": "2026-12-02T18:28:18Z",
+      "deleting": true,
+      "owner_kind": "Sandbox",
+      "owner_name": "cpu-78e9b4534d54",
+      "owner_uid": "00000000-0000-4000-8000-000000000135",
+      "ready": false,
+      "node": "sandbox-k3s",
+      "phase": "Failed",
+      "assigned": null,
+      "bound": null,
+      "ns": 228360787140727,
+      "kind": "pods",
+      "event": "DELETED",
+      "conditions": [
+        {
+          "type": "PodReadyToStartContainers",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z"
+        },
+        {
+          "type": "Initialized",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        },
+        {
+          "type": "Ready",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "ContainersReady",
+          "status": "False",
+          "lastTransitionTime": "2026-12-02T18:28:26Z",
+          "reason": "PodFailed"
+        },
+        {
+          "type": "PodScheduled",
+          "status": "True",
+          "lastTransitionTime": "2026-12-02T18:28:18Z"
+        }
+      ]
+    }
+  ]
+}

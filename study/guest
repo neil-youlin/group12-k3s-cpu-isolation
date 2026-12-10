@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+run=$(cat active-run)
+exec ssh -i "$run/client" -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$run/known_hosts" -p 39273 bench@127.0.0.1 "$@"

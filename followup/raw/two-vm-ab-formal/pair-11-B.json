@@ -1,0 +1,455 @@
+{
+  "pair": 11,
+  "arm": "B",
+  "order": 1,
+  "desk": "east",
+  "variant": "a",
+  "host_loadavg": "1.15",
+  "clocks_before": {
+    "foreground": {
+      "offset": -796752742796671,
+      "rtt_ns": 234326
+    },
+    "background": {
+      "offset": -796752654754999,
+      "rtt_ns": 260936
+    }
+  },
+  "tool": {
+    "rows": [
+      {
+        "receipt_ref": "M34",
+        "received_units": 6
+      },
+      {
+        "receipt_ref": "D87",
+        "received_units": 8
+      }
+    ],
+    "read_parse_ns": 1445714819,
+    "process_cpu_ns": 2737357107,
+    "guest_start_ns": 414582215812,
+    "guest_end_ns": 416027930631,
+    "transactions": 1500003,
+    "before": {
+      "cpu_pressure": [
+        "some avg10=0.00 avg60=0.00 avg300=0.00 total=302419",
+        "full avg10=0.00 avg60=0.00 avg300=0.00 total=269642"
+      ],
+      "guest_ns": 414578541790,
+      "weight": 35,
+      "max": "max 100000",
+      "stat": {
+        "usage_usec": 30156786,
+        "user_usec": 25011963,
+        "system_usec": 5144823,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current": 9355264,
+      "memory_max": "max",
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cpus_effective": "0-2"
+    },
+    "after": {
+      "cpu_pressure": [
+        "some avg10=0.18 avg60=0.03 avg300=0.00 total=325961",
+        "full avg10=0.18 avg60=0.03 avg300=0.00 total=292968"
+      ],
+      "guest_ns": 416028104080,
+      "weight": 35,
+      "max": "max 100000",
+      "stat": {
+        "usage_usec": 32900298,
+        "user_usec": 27318032,
+        "system_usec": 5582265,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current": 12795904,
+      "memory_max": "max",
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cpus_effective": "0-2"
+    },
+    "sqlite_version": "3.53.4",
+    "shard_metrics": [
+      {
+        "shard": 0,
+        "thread_id": 119,
+        "guest_start_ns": 414583453462,
+        "guest_end_ns": 416020853958,
+        "wall_ns": 1437400496,
+        "thread_cpu_ns": 904787646,
+        "non_cpu_ns": 532612850,
+        "schedstat_delta": {
+          "cpu_ns": 904868526,
+          "runqueue_wait_ns": 29075584,
+          "timeslices": 3889
+        },
+        "schedstat_status": "ok",
+        "schedstat_before": {
+          "status": "ok",
+          "guest_ns": 414582598793,
+          "values": {
+            "cpu_ns": 219939,
+            "runqueue_wait_ns": 0,
+            "timeslices": 3
+          }
+        },
+        "schedstat_after": {
+          "status": "ok",
+          "guest_ns": 416020860375,
+          "values": {
+            "cpu_ns": 905088465,
+            "runqueue_wait_ns": 29075584,
+            "timeslices": 3892
+          }
+        }
+      },
+      {
+        "shard": 1,
+        "thread_id": 120,
+        "guest_start_ns": 414582994153,
+        "guest_end_ns": 415948501779,
+        "wall_ns": 1365507626,
+        "thread_cpu_ns": 859856969,
+        "non_cpu_ns": 505650657,
+        "schedstat_delta": {
+          "cpu_ns": 860101326,
+          "runqueue_wait_ns": 9298858,
+          "timeslices": 3815
+        },
+        "schedstat_status": "ok",
+        "schedstat_before": {
+          "status": "ok",
+          "guest_ns": 414582860446,
+          "values": {
+            "cpu_ns": 0,
+            "runqueue_wait_ns": 0,
+            "timeslices": 1
+          }
+        },
+        "schedstat_after": {
+          "status": "ok",
+          "guest_ns": 415948508007,
+          "values": {
+            "cpu_ns": 860101326,
+            "runqueue_wait_ns": 9298858,
+            "timeslices": 3816
+          }
+        }
+      },
+      {
+        "shard": 2,
+        "thread_id": 121,
+        "guest_start_ns": 414583712093,
+        "guest_end_ns": 416027226436,
+        "wall_ns": 1443514343,
+        "thread_cpu_ns": 970295531,
+        "non_cpu_ns": 473218812,
+        "schedstat_delta": {
+          "cpu_ns": 970321886,
+          "runqueue_wait_ns": 16974375,
+          "timeslices": 3593
+        },
+        "schedstat_status": "ok",
+        "schedstat_before": {
+          "status": "ok",
+          "guest_ns": 414583352395,
+          "values": {
+            "cpu_ns": 175451,
+            "runqueue_wait_ns": 0,
+            "timeslices": 4
+          }
+        },
+        "schedstat_after": {
+          "status": "ok",
+          "guest_ns": 416027232873,
+          "values": {
+            "cpu_ns": 970497337,
+            "runqueue_wait_ns": 16974375,
+            "timeslices": 3597
+          }
+        }
+      }
+    ],
+    "cpu_pressure": {
+      "scope": "cgroup_mount_root",
+      "path": "/sys/fs/cgroup/cpu.pressure",
+      "before": {
+        "status": "ok",
+        "guest_ns": 414578989291,
+        "values": {
+          "some": 302419,
+          "full": 269642
+        }
+      },
+      "after": {
+        "status": "ok",
+        "guest_ns": 416028504895,
+        "values": {
+          "some": 325961,
+          "full": 292968
+        }
+      },
+      "delta_us": {
+        "some": 23542,
+        "full": 23326
+      }
+    }
+  },
+  "verified": true,
+  "bg": {
+    "start_ns": 413077979084,
+    "stop_ns": 420077979084,
+    "bin_ns": 50000000,
+    "chunk_bytes": 4194304,
+    "workers": 3,
+    "bins": [
+      74,
+      73,
+      73,
+      73,
+      74,
+      71,
+      71,
+      72,
+      73,
+      74,
+      73,
+      73,
+      74,
+      71,
+      71,
+      73,
+      63,
+      72,
+      60,
+      56,
+      49,
+      50,
+      44,
+      56,
+      59,
+      61,
+      60,
+      61,
+      58,
+      62,
+      62,
+      53,
+      36,
+      37,
+      37,
+      38,
+      37,
+      37,
+      38,
+      40,
+      36,
+      37,
+      38,
+      40,
+      37,
+      43,
+      38,
+      38,
+      36,
+      36,
+      38,
+      37,
+      38,
+      39,
+      41,
+      43,
+      43,
+      43,
+      45,
+      51,
+      57,
+      58,
+      71,
+      73,
+      72,
+      72,
+      74,
+      71,
+      76,
+      74,
+      75,
+      72,
+      74,
+      70,
+      73,
+      73,
+      73,
+      73,
+      73,
+      72,
+      75,
+      74,
+      72,
+      73,
+      73,
+      74,
+      72,
+      71,
+      74,
+      73,
+      74,
+      74,
+      71,
+      71,
+      75,
+      72,
+      74,
+      73,
+      72,
+      74,
+      74,
+      71,
+      73,
+      74,
+      71,
+      71,
+      71,
+      71,
+      73,
+      75,
+      74,
+      72,
+      74,
+      71,
+      73,
+      71,
+      74,
+      72,
+      73,
+      73,
+      72,
+      72,
+      72,
+      72,
+      71,
+      74,
+      72,
+      72,
+      71,
+      73,
+      74,
+      72,
+      73,
+      70,
+      73,
+      71,
+      74,
+      72,
+      75,
+      73
+    ],
+    "wrong": 0,
+    "before": {
+      "cpu_pressure": [
+        "some avg10=0.00 avg60=0.01 avg300=0.00 total=320986",
+        "full avg10=0.00 avg60=0.01 avg300=0.00 total=303430"
+      ],
+      "guest_ns": 411375881017,
+      "weight": 1,
+      "max": "max 100000",
+      "stat": {
+        "usage_usec": 210153658,
+        "user_usec": 209058500,
+        "system_usec": 1095157,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current": 12693504,
+      "memory_max": "max",
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cpus_effective": "0-2"
+    },
+    "after": {
+      "cpu_pressure": [
+        "some avg10=0.00 avg60=0.01 avg300=0.00 total=344176",
+        "full avg10=0.00 avg60=0.01 avg300=0.00 total=326558"
+      ],
+      "guest_ns": 420078871571,
+      "weight": 1,
+      "max": "max 100000",
+      "stat": {
+        "usage_usec": 231031680,
+        "user_usec": 229900796,
+        "system_usec": 1130884,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current": 12804096,
+      "memory_max": "max",
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cpus_effective": "0-2"
+    },
+    "sha256": "2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e"
+  },
+  "clocks_after": {
+    "foreground": {
+      "offset": -796752743138994,
+      "rtt_ns": 241311
+    },
+    "background": {
+      "offset": -796752655097047,
+      "rtt_ns": 257794
+    }
+  },
+  "overlap": {
+    "foreground_host_estimated_ns": [
+      797167325012483,
+      797168770727302
+    ],
+    "background_host_estimated_ns": [
+      797165732734083,
+      797172732734083
+    ],
+    "combined_clock_guard_ns": 935494.5,
+    "foreground_fully_inside": true
+  }
+}

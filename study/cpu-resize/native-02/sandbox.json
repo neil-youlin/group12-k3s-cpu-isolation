@@ -1,0 +1,45 @@
+{
+  "conditions": {
+    "A": {
+      "fg": "250m",
+      "bg": false,
+      "limit": null
+    },
+    "B": {
+      "fg": "250m",
+      "bg": true,
+      "limit": null
+    },
+    "C": {
+      "fg": "1000m",
+      "bg": true,
+      "limit": null
+    },
+    "D": {
+      "fg": "1000m",
+      "bg": true,
+      "limit": "500m"
+    }
+  },
+  "node_capacity": {
+    "cpu": "3",
+    "ephemeral-storage": "11845011242",
+    "hugepages-1Gi": "0",
+    "hugepages-2Mi": "0",
+    "memory": "4518844Ki",
+    "pods": "110"
+  },
+  "guest": "Linux 6.1.0-56-amd64\n3\ncgroup2fs\ncpuset cpu io memory hugetlb pids rdma misc",
+  "pool_replicas": 0,
+  "node": {
+    "architecture": "amd64",
+    "containerRuntimeVersion": "containerd://2.1.5-k3s1",
+    "kernelVersion": "6.1.0-56-amd64",
+    "kubeletVersion": "v1.35.0+k3s1",
+    "operatingSystem": "linux",
+    "osImage": "Debian GNU/Linux 12 (bookworm)"
+  },
+  "controller": {
+    "image": "registry.k8s.io/agent-sandbox/agent-sandbox-controller:v1.0.3"
+  }
+}

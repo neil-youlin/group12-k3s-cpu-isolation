@@ -1,0 +1,189 @@
+{
+  "warning": "L1/L2 guest-container targets and L3 whole-QEMU scope are not interchangeable. L4 pauses (zero service). Three 100 ms wall blocks, not aligned CFS epochs. Treat unconfirmed as censored.",
+  "by_arm": {
+    "L1": {
+      "n": 30,
+      "censored": 0,
+      "ack_ms": {
+        "n": 30,
+        "median": 304.201468,
+        "min": 283.739427,
+        "max": 322.758728
+      },
+      "state_readback_ms": {
+        "n": 30,
+        "median": 477.10882549999997,
+        "min": 443.604263,
+        "max": 675.716817
+      },
+      "pre_vcpu_cores": {
+        "n": 30,
+        "median": 2.8948572551303613,
+        "min": 2.8696142983290005,
+        "max": 2.9115006456303605
+      },
+      "stable_vcpu_cores": {
+        "n": 30,
+        "median": 0.5172433637001173,
+        "min": 0.47741146015517166,
+        "max": 0.606820788488518
+      },
+      "stable_host_scope_cores": {
+        "n": 30,
+        "median": 0.540002463028912,
+        "min": 0.49937407573270703,
+        "max": 0.6292185050369408
+      },
+      "first_confirmed_sustained_start_ms": {
+        "n": 30,
+        "median": 533.3297255,
+        "min": 453.604263,
+        "max": 869.583861
+      },
+      "confirmation_available_ms": {
+        "n": 30,
+        "median": 833.3297255,
+        "min": 753.604263,
+        "max": 1169.583861
+      }
+    },
+    "L2": {
+      "n": 30,
+      "censored": 0,
+      "ack_ms": {
+        "n": 30,
+        "median": 180.85499249999998,
+        "min": 154.562187,
+        "max": 223.585766
+      },
+      "state_readback_ms": {
+        "n": 30,
+        "median": 329.704976,
+        "min": 310.125584,
+        "max": 389.194549
+      },
+      "pre_vcpu_cores": {
+        "n": 30,
+        "median": 2.892375413220482,
+        "min": 2.868643589256186,
+        "max": 2.9076636531380635
+      },
+      "stable_vcpu_cores": {
+        "n": 30,
+        "median": 0.5272225163758311,
+        "min": 0.5014675654929693,
+        "max": 0.5730275653987185
+      },
+      "stable_host_scope_cores": {
+        "n": 30,
+        "median": 0.549554943369415,
+        "min": 0.5245537021504225,
+        "max": 0.5971866490576758
+      },
+      "first_confirmed_sustained_start_ms": {
+        "n": 30,
+        "median": 397.482127,
+        "min": 320.125584,
+        "max": 620.627094
+      },
+      "confirmation_available_ms": {
+        "n": 30,
+        "median": 697.482127,
+        "min": 620.125584,
+        "max": 920.627094
+      }
+    },
+    "L3": {
+      "n": 30,
+      "censored": 0,
+      "ack_ms": {
+        "n": 30,
+        "median": 6.4211985,
+        "min": 5.708476,
+        "max": 7.516383
+      },
+      "state_readback_ms": {
+        "n": 30,
+        "median": 6.524846,
+        "min": 5.769101,
+        "max": 7.648527
+      },
+      "pre_vcpu_cores": {
+        "n": 30,
+        "median": 2.889828351558675,
+        "min": 2.855182148374503,
+        "max": 2.908046960334774
+      },
+      "stable_vcpu_cores": {
+        "n": 30,
+        "median": 0.48713154792406194,
+        "min": 0.45102205553278685,
+        "max": 0.49450725496040615
+      },
+      "stable_host_scope_cores": {
+        "n": 30,
+        "median": 0.4996863292979955,
+        "min": 0.46803120551636684,
+        "max": 0.5086642609705424
+      },
+      "first_confirmed_sustained_start_ms": {
+        "n": 30,
+        "median": 26.503020499999998,
+        "min": 16.816684,
+        "max": 27.648527
+      },
+      "confirmation_available_ms": {
+        "n": 30,
+        "median": 326.5030205,
+        "min": 316.816684,
+        "max": 327.648527
+      }
+    },
+    "L4": {
+      "n": 30,
+      "censored": 0,
+      "ack_ms": {
+        "n": 30,
+        "median": 7.56157,
+        "min": 1.370406,
+        "max": 392.937246
+      },
+      "state_readback_ms": {
+        "n": 30,
+        "median": 8.498839,
+        "min": 2.223548,
+        "max": 393.878042
+      },
+      "pre_vcpu_cores": {
+        "n": 30,
+        "median": 2.691379504745847,
+        "min": 2.649859108071784,
+        "max": 2.7306566385644686
+      },
+      "stable_vcpu_cores": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "stable_host_scope_cores": {
+        "n": 30,
+        "median": 0.0001870546552353424,
+        "min": 0.0,
+        "max": 0.00029726602433379596
+      },
+      "first_confirmed_sustained_start_ms": {
+        "n": 30,
+        "median": 8.498839,
+        "min": 2.223548,
+        "max": 393.878042
+      },
+      "confirmation_available_ms": {
+        "n": 30,
+        "median": 308.498839,
+        "min": 302.223548,
+        "max": 693.878042
+      }
+    }
+  }
+}

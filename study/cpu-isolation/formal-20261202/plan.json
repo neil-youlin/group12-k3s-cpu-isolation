@@ -1,0 +1,173 @@
+{
+  "mode": "local_model_live",
+  "demo": false,
+  "entries": [
+    {
+      "block": 1,
+      "workload": "ledger",
+      "variant": "a",
+      "orders": [
+        "PO-104",
+        "PO-208",
+        "PO-315"
+      ],
+      "arms": "ABDC"
+    },
+    {
+      "block": 2,
+      "workload": "ledger",
+      "variant": "b",
+      "orders": [
+        "PO-208",
+        "PO-315",
+        "PO-104"
+      ],
+      "arms": "BCAD"
+    },
+    {
+      "block": 3,
+      "workload": "ledger",
+      "variant": "b",
+      "orders": [
+        "PO-315",
+        "PO-104",
+        "PO-208"
+      ],
+      "arms": "CDBA"
+    },
+    {
+      "block": 4,
+      "workload": "ledger",
+      "variant": "a",
+      "orders": [
+        "PO-104",
+        "PO-208",
+        "PO-315"
+      ],
+      "arms": "DACB"
+    },
+    {
+      "block": 5,
+      "workload": "ledger",
+      "variant": "b",
+      "orders": [
+        "PO-208",
+        "PO-315",
+        "PO-104"
+      ],
+      "arms": "ABDC"
+    },
+    {
+      "block": 6,
+      "workload": "ledger",
+      "variant": "a",
+      "orders": [
+        "PO-315",
+        "PO-104",
+        "PO-208"
+      ],
+      "arms": "BCAD"
+    },
+    {
+      "block": 7,
+      "workload": "ledger",
+      "variant": "a",
+      "orders": [
+        "PO-104",
+        "PO-208",
+        "PO-315"
+      ],
+      "arms": "CDBA"
+    },
+    {
+      "block": 8,
+      "workload": "ledger",
+      "variant": "b",
+      "orders": [
+        "PO-208",
+        "PO-315",
+        "PO-104"
+      ],
+      "arms": "DACB"
+    },
+    {
+      "block": 1,
+      "workload": "light",
+      "variant": "a",
+      "orders": [
+        "PO-104",
+        "PO-208",
+        "PO-315"
+      ],
+      "arms": "ACDB"
+    },
+    {
+      "block": 2,
+      "workload": "light",
+      "variant": "b",
+      "orders": [
+        "PO-104",
+        "PO-208",
+        "PO-315"
+      ],
+      "arms": "BDCA"
+    }
+  ],
+  "conditions": {
+    "A": {
+      "fg": "250m",
+      "bg": false,
+      "limit": null
+    },
+    "B": {
+      "fg": "250m",
+      "bg": true,
+      "limit": null
+    },
+    "C": {
+      "fg": "1000m",
+      "bg": true,
+      "limit": null
+    },
+    "D": {
+      "fg": "1000m",
+      "bg": true,
+      "limit": "500m"
+    }
+  },
+  "arrival_gap_s": 14,
+  "last_observation_s": 15,
+  "deadline_s": 30,
+  "bg_lead_s": 1,
+  "code_sha256": {
+    "background.py": "74200c4b9b9764e40f26f89dd8663b0330636d4410af1a5a54ee157d4f06c99d",
+    "dataset.py": "dfc0d4aa3ee4ce99c1daebe861cfc71ec5b104a768d9f0b84aea2714fb566102",
+    "foreground.py": "b743fbeee6df7bd6103db0c0055ee9e6a799c458e5e115d4bcc3af6e67fa3ed1",
+    "guest_meter.py": "eb47db2c1a2958b7412f15a8befa67862420103cd097eddb5096f27004780bd3",
+    "lab.py": "241d5c41e1aeac46076ed11f8e297a09b69d77bcf9eedc380a804e2394f61a0e",
+    "metrics.py": "598e7db884c6622be43e5304892874b58965a5ebcaf4dfc1706c34c49a3bd330",
+    "run_study.py": "1bbda044220bb157e501f67e8269b40ae1fe748941cd21b8fe4be477776eb57e"
+  },
+  "db": {
+    "shards": {
+      "shard-0.sqlite": {
+        "sha256": "f76a80a8959d59098c14b0ce2d2ceb57f2d28e0298398cc18506b26379e201d4",
+        "rows": 1500006,
+        "bytes": 20815872
+      },
+      "shard-1.sqlite": {
+        "sha256": "0490f94ca1e0422c2ddc14f51234aa95cd4a6b17f6d27dfb960f156f171fc66f",
+        "rows": 1500006,
+        "bytes": 20815872
+      },
+      "shard-2.sqlite": {
+        "sha256": "1c48466e211648958492318a56ddca5e9a952cbc8b819c7d19ad18f471e5a1d7",
+        "rows": 1500006,
+        "bytes": 20815872
+      }
+    },
+    "sqlite_generator_version": "3.46.1",
+    "synthetic_pairs_per_shard": 750000,
+    "total_rows": 4500018
+  }
+}

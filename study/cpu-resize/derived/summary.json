@@ -1,0 +1,93 @@
+{
+  "F": {
+    "median": {
+      "e2e_correct_s": 5.63735692,
+      "terminal_s": 5.619793807000001,
+      "receipt_s": 0.8679340339999999,
+      "model_http_s": 2.1586394365,
+      "pod_ready_s": 1.5752343309999999,
+      "exec_s": 1.89146319,
+      "protect_wait_s": 4.54e-06,
+      "bg_chunks_s": 211.41666666666669,
+      "bg_request_chunks_s": 208.00318979266348,
+      "bg_model_chunks_s": 213.60805860805863,
+      "bg_sql_chunks_s": 192.3529411764706,
+      "return_to_500_after_verifier_s": 6.6355e-06,
+      "effective_wide_during_model_s": 0.0,
+      "last_wide_minus_verifier_s": null,
+      "bg_wait_chunks_s": null,
+      "bg_post_verifier_chunks_s": 214.45344129554655
+    },
+    "requests": 6,
+    "correct": 5,
+    "route_ok": 6,
+    "late": 0,
+    "errors": 0,
+    "chunks": 22951,
+    "bg_wrong": 0,
+    "all_finish_in_window": true
+  },
+  "D": {
+    "median": {
+      "e2e_correct_s": 7.623744649,
+      "terminal_s": 7.612476097,
+      "receipt_s": 0.8374980325000001,
+      "model_http_s": 2.4087909979999997,
+      "pod_ready_s": 2.1389332750000003,
+      "exec_s": 1.8731944815000001,
+      "protect_wait_s": 1.154074735,
+      "bg_chunks_s": 374.6388888888889,
+      "bg_request_chunks_s": 456.63957688338496,
+      "bg_model_chunks_s": 506.45021645021643,
+      "bg_sql_chunks_s": 196.25,
+      "return_to_500_after_verifier_s": 1.3307374235,
+      "effective_wide_during_model_s": 0.6456221655000001,
+      "last_wide_minus_verifier_s": 0.3186471525,
+      "bg_wait_chunks_s": 1249.7272727272725,
+      "bg_post_verifier_chunks_s": 315.714449252467
+    },
+    "requests": 6,
+    "correct": 5,
+    "route_ok": 6,
+    "late": 0,
+    "errors": 0,
+    "chunks": 40468,
+    "bg_wrong": 0,
+    "all_finish_in_window": true
+  },
+  "paired_dynamic_minus_fixed": {
+    "e2e_correct_s": 1.92995756,
+    "terminal_s": 1.9383219045,
+    "receipt_s": -0.030358322999999965,
+    "model_http_s": 0.20923906149999993,
+    "pod_ready_s": 0.5554852865000001,
+    "protect_wait_s": 1.154070649,
+    "bg_chunks_s": 163.22222222222223,
+    "bg_model_chunks_s": 285.37716787716784,
+    "bg_sql_chunks_s": 1.5460526315789451
+  },
+  "resize": {
+    "3": {
+      "n": 18,
+      "median": {
+        "kubectl_ack_s": 0.10988165750000001,
+        "effective_s": 0.33035342300000003,
+        "host_wait_s": 0.33151824500000004,
+        "bracket_ms": 8.3317955
+      },
+      "max_effective_s": 1.69131998,
+      "preflight_median_effective_s": 0.137316695
+    },
+    "500m": {
+      "n": 18,
+      "median": {
+        "kubectl_ack_s": 0.1894604425,
+        "effective_s": 0.776256814,
+        "host_wait_s": 0.777511791,
+        "bracket_ms": 8.286285
+      },
+      "max_effective_s": 1.036589976,
+      "preflight_median_effective_s": 0.223156651
+    }
+  }
+}

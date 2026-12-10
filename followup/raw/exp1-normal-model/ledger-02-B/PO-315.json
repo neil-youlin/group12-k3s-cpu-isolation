@@ -1,0 +1,860 @@
+{
+  "id": "cpu-3ce2b9d9af82",
+  "variant": "b",
+  "order": "PO-315",
+  "question": "Reconcile purchase order PO-315. Give the manifest identity, expected and received units, signed variance and status.",
+  "calls": [
+    {
+      "kind": "decision",
+      "payload": {
+        "model": "group12",
+        "temperature": 0,
+        "seed": 12,
+        "cache_prompt": false,
+        "max_tokens": 144,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You choose the next action to reconcile one purchase order. The caller gives a list of the actual completed tools under COMPLETED.\nIf COMPLETED is [], request read_dispatch.\nIf COMPLETED is [\"read_dispatch\"], match the requested order_id in that tool's rows. Request ONE tool based on the matched desk: west -> read_west_receipts, east -> read_east_receipts, north -> read_north_receipts.\nIf both read_dispatch and the requested desk tool are in COMPLETED, choose finish. Return JSON with your chosen action."
+          },
+          {
+            "role": "user",
+            "content": "Reconcile purchase order PO-315. Give the manifest identity, expected and received units, signed variance and status.\nCOMPLETED: []\nNext action?"
+          }
+        ],
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "decision",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "read_dispatch",
+                    "read_west_receipts",
+                    "read_east_receipts",
+                    "read_north_receipts",
+                    "finish"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "start_ns": 798720050944164,
+      "end_ns": 798720569868747,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action\": \"read_dispatch\"\n}"
+            }
+          }
+        ],
+        "created": 1796806467,
+        "model": "group12",
+        "system_fingerprint": "b12919-92f76e5c5",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 156,
+          "total_tokens": 171,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 156,
+          "prompt_ms": 347.164,
+          "prompt_per_token_ms": 2.2254102564102562,
+          "prompt_per_second": 449.3553479047367,
+          "predicted_n": 15,
+          "predicted_ms": 159.198,
+          "predicted_per_token_ms": 11.371285714285715,
+          "predicted_per_second": 87.94080327642307
+        }
+      }
+    },
+    {
+      "kind": "decision",
+      "payload": {
+        "model": "group12",
+        "temperature": 0,
+        "seed": 12,
+        "cache_prompt": false,
+        "max_tokens": 144,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You choose the next action to reconcile one purchase order. The caller gives a list of the actual completed tools under COMPLETED.\nIf COMPLETED is [], request read_dispatch.\nIf COMPLETED is [\"read_dispatch\"], match the requested order_id in that tool's rows. Request ONE tool based on the matched desk: west -> read_west_receipts, east -> read_east_receipts, north -> read_north_receipts.\nIf both read_dispatch and the requested desk tool are in COMPLETED, choose finish. Return JSON with your chosen action."
+          },
+          {
+            "role": "user",
+            "content": "Reconcile purchase order PO-315. Give the manifest identity, expected and received units, signed variance and status.\nObserved read_dispatch = [{\"order_id\":\"PO-104\",\"desk\":\"north\",\"receipt_ref\":\"S42\",\"expected_units\":6},{\"order_id\":\"PO-208\",\"desk\":\"west\",\"receipt_ref\":\"H58\",\"expected_units\":5},{\"order_id\":\"PO-315\",\"desk\":\"east\",\"receipt_ref\":\"V26\",\"expected_units\":8}]\nCOMPLETED: [\"read_dispatch\"]\nNext action?"
+          }
+        ],
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "decision",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "read_dispatch",
+                    "read_west_receipts",
+                    "read_east_receipts",
+                    "read_north_receipts",
+                    "finish"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "start_ns": 798723664278616,
+      "end_ns": 798724214806630,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action\": \"read_east_receipts\"\n}"
+            }
+          }
+        ],
+        "created": 1796806471,
+        "model": "group12",
+        "system_fingerprint": "b12919-92f76e5c5",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 18,
+          "prompt_tokens": 240,
+          "total_tokens": 258,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 240,
+          "prompt_ms": 345.29,
+          "prompt_per_token_ms": 1.4387083333333335,
+          "prompt_per_second": 695.0679139274232,
+          "predicted_n": 18,
+          "predicted_ms": 202.857,
+          "predicted_per_token_ms": 11.932764705882352,
+          "predicted_per_second": 83.80287591751825
+        }
+      }
+    },
+    {
+      "kind": "decision",
+      "payload": {
+        "model": "group12",
+        "temperature": 0,
+        "seed": 12,
+        "cache_prompt": false,
+        "max_tokens": 144,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You choose the next action to reconcile one purchase order. The caller gives a list of the actual completed tools under COMPLETED.\nIf COMPLETED is [], request read_dispatch.\nIf COMPLETED is [\"read_dispatch\"], match the requested order_id in that tool's rows. Request ONE tool based on the matched desk: west -> read_west_receipts, east -> read_east_receipts, north -> read_north_receipts.\nIf both read_dispatch and the requested desk tool are in COMPLETED, choose finish. Return JSON with your chosen action."
+          },
+          {
+            "role": "user",
+            "content": "Reconcile purchase order PO-315. Give the manifest identity, expected and received units, signed variance and status.\nObserved read_dispatch = [{\"order_id\":\"PO-104\",\"desk\":\"north\",\"receipt_ref\":\"S42\",\"expected_units\":6},{\"order_id\":\"PO-208\",\"desk\":\"west\",\"receipt_ref\":\"H58\",\"expected_units\":5},{\"order_id\":\"PO-315\",\"desk\":\"east\",\"receipt_ref\":\"V26\",\"expected_units\":8}]\nObserved read_east_receipts = [{\"receipt_ref\":\"V26\",\"received_units\":7},{\"receipt_ref\":\"D87\",\"received_units\":8}]\nCOMPLETED: [\"read_dispatch\",\"read_east_receipts\"]\nNext action?"
+          }
+        ],
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "decision",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "read_dispatch",
+                    "read_west_receipts",
+                    "read_east_receipts",
+                    "read_north_receipts",
+                    "finish"
+                  ]
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "start_ns": 798726339044967,
+      "end_ns": 798726791838049,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action\": \"finish\"\n}"
+            }
+          }
+        ],
+        "created": 1796806473,
+        "model": "group12",
+        "system_fingerprint": "b12919-92f76e5c5",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 279,
+          "total_tokens": 293,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 279,
+          "prompt_ms": 289.021,
+          "prompt_per_token_ms": 1.0359175627240145,
+          "prompt_per_second": 965.3277789503185,
+          "predicted_n": 14,
+          "predicted_ms": 161.479,
+          "predicted_per_token_ms": 12.42146153846154,
+          "predicted_per_second": 80.50582428674936
+        }
+      }
+    },
+    {
+      "kind": "answer",
+      "payload": {
+        "model": "group12",
+        "temperature": 0,
+        "seed": 12,
+        "cache_prompt": false,
+        "max_tokens": 144,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Reconcile the requested purchase order using only the observed records. Copy order_id, desk, receipt_ref and expected_units from its manifest row. The desk tool reports already summed received_units for each receipt_ref. Find the ONE receipt_ref matching the manifest and copy its received_units. Compute variance_units as a signed integer: subtract expected_units from received_units. Examples: received 11 and expected 14 gives -3 and SHORT; received 18 and expected 14 gives 4 and OVER; received 14 and expected 14 gives 0 and MATCH. For the actual record, calculate using its two numbers. Return one JSON record."
+          },
+          {
+            "role": "user",
+            "content": "Reconcile purchase order PO-315. Give the manifest identity, expected and received units, signed variance and status.\nObserved read_dispatch = [{\"order_id\":\"PO-104\",\"desk\":\"north\",\"receipt_ref\":\"S42\",\"expected_units\":6},{\"order_id\":\"PO-208\",\"desk\":\"west\",\"receipt_ref\":\"H58\",\"expected_units\":5},{\"order_id\":\"PO-315\",\"desk\":\"east\",\"receipt_ref\":\"V26\",\"expected_units\":8}]\nObserved read_east_receipts = [{\"receipt_ref\":\"V26\",\"received_units\":7},{\"receipt_ref\":\"D87\",\"received_units\":8}]"
+          }
+        ],
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "reconciliation",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "order_id": {
+                  "type": "string"
+                },
+                "desk": {
+                  "type": "string"
+                },
+                "receipt_ref": {
+                  "type": "string"
+                },
+                "expected_units": {
+                  "type": "integer"
+                },
+                "received_units": {
+                  "type": "integer"
+                },
+                "variance_units": {
+                  "type": "integer"
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "MATCH",
+                    "SHORT",
+                    "OVER"
+                  ]
+                }
+              },
+              "required": [
+                "order_id",
+                "desk",
+                "receipt_ref",
+                "expected_units",
+                "received_units",
+                "variance_units",
+                "status"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "start_ns": 798726791858513,
+      "end_ns": 798727609423418,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"order_id\": \"PO-315\",\n  \"desk\": \"east\",\n  \"receipt_ref\": \"V26\",\n  \"expected_units\": 8,\n  \"received_units\": 7,\n  \"variance_units\": -1,\n  \"status\": \"SHORT\"\n}"
+            }
+          }
+        ],
+        "created": 1796806474,
+        "model": "group12",
+        "system_fingerprint": "b12919-92f76e5c5",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 287,
+          "total_tokens": 355,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 287,
+          "prompt_ms": 145.901,
+          "prompt_per_token_ms": 0.5083658536585366,
+          "prompt_per_second": 1967.087271506021,
+          "predicted_n": 68,
+          "predicted_ms": 663.784,
+          "predicted_per_token_ms": 9.907223880597014,
+          "predicted_per_second": 100.93644920636834
+        }
+      }
+    }
+  ],
+  "tools": [
+    {
+      "name": "read_dispatch",
+      "pod_uid": "00000000-0000-4000-8000-0000000001e2",
+      "start_ns": 798722713347246,
+      "end_ns": 798723664191451,
+      "value": {
+        "rows": [
+          {
+            "order_id": "PO-104",
+            "desk": "north",
+            "receipt_ref": "S42",
+            "expected_units": 6
+          },
+          {
+            "order_id": "PO-208",
+            "desk": "west",
+            "receipt_ref": "H58",
+            "expected_units": 5
+          },
+          {
+            "order_id": "PO-315",
+            "desk": "east",
+            "receipt_ref": "V26",
+            "expected_units": 8
+          }
+        ],
+        "read_parse_ns": 155049,
+        "process_cpu_ns": 158043,
+        "guest_start_ns": 280441085595,
+        "guest_end_ns": 280441240644,
+        "transactions": null,
+        "before": {
+          "cpu_pressure": [
+            "some avg10=2.35 avg60=0.42 avg300=0.08 total=263601",
+            "full avg10=2.17 avg60=0.39 avg300=0.08 total=250324"
+          ],
+          "guest_ns": 280440708430,
+          "weight": 35,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 640799,
+            "user_usec": 438246,
+            "system_usec": 202553,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 23298048,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "after": {
+          "cpu_pressure": [
+            "some avg10=2.35 avg60=0.42 avg300=0.08 total=263601",
+            "full avg10=2.17 avg60=0.39 avg300=0.08 total=250324"
+          ],
+          "guest_ns": 280441290201,
+          "weight": 35,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 642014,
+            "user_usec": 439076,
+            "system_usec": 202937,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 23289856,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "sqlite_version": "3.53.4",
+        "shard_metrics": [],
+        "cpu_pressure": {
+          "scope": "cgroup_mount_root",
+          "path": "/sys/fs/cgroup/cpu.pressure",
+          "before": {
+            "status": "ok",
+            "guest_ns": 280441016359,
+            "values": {
+              "some": 263601,
+              "full": 250324
+            }
+          },
+          "after": {
+            "status": "ok",
+            "guest_ns": 280441541410,
+            "values": {
+              "some": 263601,
+              "full": 250324
+            }
+          },
+          "delta_us": {
+            "some": 0,
+            "full": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "read_east_receipts",
+      "pod_uid": "00000000-0000-4000-8000-0000000001e2",
+      "start_ns": 798724214836174,
+      "end_ns": 798726338951516,
+      "value": {
+        "rows": [
+          {
+            "receipt_ref": "V26",
+            "received_units": 7
+          },
+          {
+            "receipt_ref": "D87",
+            "received_units": 8
+          }
+        ],
+        "read_parse_ns": 1386657396,
+        "process_cpu_ns": 1426794486,
+        "guest_start_ns": 281733683139,
+        "guest_end_ns": 283120340535,
+        "transactions": 1500003,
+        "before": {
+          "cpu_pressure": [
+            "some avg10=2.35 avg60=0.42 avg300=0.08 total=402734",
+            "full avg10=2.17 avg60=0.39 avg300=0.08 total=370713"
+          ],
+          "guest_ns": 281733318858,
+          "weight": 35,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 1054157,
+            "user_usec": 798690,
+            "system_usec": 255466,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 16744448,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "after": {
+          "cpu_pressure": [
+            "some avg10=8.45 avg60=1.58 avg300=0.33 total=1343603",
+            "full avg10=5.58 avg60=1.06 avg300=0.22 total=865189"
+          ],
+          "guest_ns": 283120473606,
+          "weight": 35,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 2632192,
+            "user_usec": 2102274,
+            "system_usec": 529917,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 19886080,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "sqlite_version": "3.53.4",
+        "shard_metrics": [
+          {
+            "shard": 0,
+            "thread_id": 40,
+            "guest_start_ns": 281741251568,
+            "guest_end_ns": 283113578321,
+            "wall_ns": 1372326753,
+            "thread_cpu_ns": 414243162,
+            "non_cpu_ns": 958083591,
+            "schedstat_delta": {
+              "cpu_ns": 414377576,
+              "runqueue_wait_ns": 954038397,
+              "timeslices": 501
+            },
+            "schedstat_status": "ok",
+            "schedstat_before": {
+              "status": "ok",
+              "guest_ns": 281734748756,
+              "values": {
+                "cpu_ns": 193140,
+                "runqueue_wait_ns": 1684680,
+                "timeslices": 2
+              }
+            },
+            "schedstat_after": {
+              "status": "ok",
+              "guest_ns": 283113585027,
+              "values": {
+                "cpu_ns": 414570716,
+                "runqueue_wait_ns": 955723077,
+                "timeslices": 503
+              }
+            }
+          },
+          {
+            "shard": 1,
+            "thread_id": 41,
+            "guest_start_ns": 281735088712,
+            "guest_end_ns": 283008428193,
+            "wall_ns": 1273339481,
+            "thread_cpu_ns": 517117093,
+            "non_cpu_ns": 756222388,
+            "schedstat_delta": {
+              "cpu_ns": 517176131,
+              "runqueue_wait_ns": 744496385,
+              "timeslices": 680
+            },
+            "schedstat_status": "ok",
+            "schedstat_before": {
+              "status": "ok",
+              "guest_ns": 281734924838,
+              "values": {
+                "cpu_ns": 52015,
+                "runqueue_wait_ns": 101800,
+                "timeslices": 4
+              }
+            },
+            "schedstat_after": {
+              "status": "ok",
+              "guest_ns": 283008435137,
+              "values": {
+                "cpu_ns": 517228146,
+                "runqueue_wait_ns": 744598185,
+                "timeslices": 684
+              }
+            }
+          },
+          {
+            "shard": 2,
+            "thread_id": 42,
+            "guest_start_ns": 281741555091,
+            "guest_end_ns": 283022186264,
+            "wall_ns": 1280631173,
+            "thread_cpu_ns": 493284367,
+            "non_cpu_ns": 787346806,
+            "schedstat_delta": {
+              "cpu_ns": 493340769,
+              "runqueue_wait_ns": 758015613,
+              "timeslices": 681
+            },
+            "schedstat_status": "ok",
+            "schedstat_before": {
+              "status": "ok",
+              "guest_ns": 281741369080,
+              "values": {
+                "cpu_ns": 171475,
+                "runqueue_wait_ns": 6242491,
+                "timeslices": 7
+              }
+            },
+            "schedstat_after": {
+              "status": "ok",
+              "guest_ns": 283022193079,
+              "values": {
+                "cpu_ns": 493512244,
+                "runqueue_wait_ns": 764258104,
+                "timeslices": 688
+              }
+            }
+          }
+        ],
+        "cpu_pressure": {
+          "scope": "cgroup_mount_root",
+          "path": "/sys/fs/cgroup/cpu.pressure",
+          "before": {
+            "status": "ok",
+            "guest_ns": 281733620350,
+            "values": {
+              "some": 402734,
+              "full": 370713
+            }
+          },
+          "after": {
+            "status": "ok",
+            "guest_ns": 283120749777,
+            "values": {
+              "some": 1343603,
+              "full": 865189
+            }
+          },
+          "delta_us": {
+            "some": 940869,
+            "full": 494476
+          }
+        }
+      }
+    }
+  ],
+  "allocation": {
+    "claim": "cpu-3ce2b9d9af82",
+    "submit_ns": 798720569907510,
+    "ack_ns": 798720977715222,
+    "claim_uid": "00000000-0000-4000-8000-0000000001e3",
+    "box": "cpu-3ce2b9d9af82",
+    "box_uid": "00000000-0000-4000-8000-0000000001e4",
+    "pod": "cpu-3ce2b9d9af82",
+    "pod_uid": "00000000-0000-4000-8000-0000000001e2",
+    "node": "sandbox-k3s",
+    "sandbox_seen_ns": 798720985540456,
+    "pod_seen_ns": 798721001132884,
+    "bound_seen_ns": 798721009306360,
+    "bound_at_first": false,
+    "pod_ready_seen_ns": 798722694776816,
+    "claim_ready_seen_ns": 798722713254913,
+    "acquired_ns": 798722713339494
+  },
+  "start_ns": 798720050909800,
+  "answer_received_ns": 798727609427260,
+  "verifier": {
+    "pass_all": true,
+    "answer_exact": true,
+    "dependent_sequence": true,
+    "model_execution_match": true,
+    "fixed_tool_data": true,
+    "prior_results_in_next_prompt": true,
+    "ordered_times": true,
+    "decisions": [
+      "read_dispatch",
+      "read_east_receipts",
+      "finish"
+    ],
+    "expected": {
+      "order_id": "PO-315",
+      "desk": "east",
+      "receipt_ref": "V26",
+      "expected_units": 8,
+      "received_units": 7,
+      "variance_units": -1,
+      "status": "SHORT"
+    },
+    "returned": {
+      "order_id": "PO-315",
+      "desk": "east",
+      "receipt_ref": "V26",
+      "expected_units": 8,
+      "received_units": 7,
+      "variance_units": -1,
+      "status": "SHORT"
+    },
+    "parse_error": null
+  },
+  "end_ns": 798727610258122,
+  "correct_ns": 798727610258122,
+  "target_ns": 798720050782074,
+  "deadline_missed": false,
+  "admitted": {
+    "pod_uid": "00000000-0000-4000-8000-0000000001e2",
+    "container_id": "000000000000000000000000000000000000000000000000000000000000016f",
+    "restarts": 0,
+    "image_id": "docker.io/library/python@sha256:769f2b47fc4722cc68ce31b9629672b2253919ce8286197c9d4fec7bf44c9ae5",
+    "qos": "Burstable",
+    "resources": {
+      "limits": {
+        "memory": "256Mi"
+      },
+      "requests": {
+        "cpu": "250m",
+        "memory": "64Mi"
+      }
+    },
+    "tree": {
+      "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_0000000001e2.slice",
+      "pod": {
+        "cpu_pressure": [
+          "some avg10=10.16 avg60=1.99 avg300=0.42 total=1260111",
+          "full avg10=6.58 avg60=1.31 avg300=0.27 total=867517"
+        ],
+        "guest_ns": 285020174032,
+        "weight": 10,
+        "max": "max 100000",
+        "stat": {
+          "usage_usec": 2963750,
+          "user_usec": 2329877,
+          "system_usec": 633873,
+          "nr_periods": 0,
+          "nr_throttled": 0,
+          "throttled_usec": 0,
+          "nr_bursts": 0,
+          "burst_usec": 0
+        },
+        "memory_current": 7839744,
+        "memory_max": "268435456",
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "cpus_effective": "0-2"
+      },
+      "children": {
+        "cri-containerd-000000000000000000000000000000000000000000000000000000000000016f.scope": {
+          "cpu_pressure": [
+            "some avg10=10.54 avg60=2.19 avg300=0.46 total=1413066",
+            "full avg10=6.74 avg60=1.42 avg300=0.30 total=929713"
+          ],
+          "guest_ns": 285020492875,
+          "weight": 35,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 2935042,
+            "user_usec": 2314320,
+            "system_usec": 620721,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 7622656,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "cri-containerd-0000000000000000000000000000000000000000000000000000000000000170.scope": {
+          "cpu_pressure": [
+            "some avg10=0.12 avg60=0.02 avg300=0.00 total=28146",
+            "full avg10=0.12 avg60=0.02 avg300=0.00 total=25404"
+          ],
+          "guest_ns": 285020754829,
+          "weight": 1,
+          "max": "max 100000",
+          "stat": {
+            "usage_usec": 28708,
+            "user_usec": 16460,
+            "system_usec": 12248,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 196608,
+          "memory_max": "max",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        }
+      }
+    }
+  }
+}

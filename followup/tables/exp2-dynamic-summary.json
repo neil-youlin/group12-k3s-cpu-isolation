@@ -1,0 +1,71 @@
+{
+  "n": 72,
+  "plan": {
+    "best": "L3",
+    "warm_pods": true,
+    "cases": 6,
+    "repetitions": 4,
+    "arms": [
+      "F",
+      "L1",
+      "L3"
+    ],
+    "window_s": 18
+  },
+  "arms": {
+    "F": {
+      "n": 24,
+      "correct": 20,
+      "fixed_tool_data": 24,
+      "correct_median_s": 3.7590984885000003,
+      "bg_median_chunks_s": 239.23684210526318
+    },
+    "L1": {
+      "n": 24,
+      "correct": 20,
+      "fixed_tool_data": 24,
+      "correct_median_s": 7.2661276015,
+      "bg_median_chunks_s": 389.7631578947369
+    },
+    "L3": {
+      "n": 24,
+      "correct": 20,
+      "fixed_tool_data": 24,
+      "correct_median_s": 3.924156453,
+      "bg_median_chunks_s": 364.57894736842104
+    }
+  },
+  "paired": {
+    "L1-F": {
+      "matched_n": 24,
+      "joint_correct": 20,
+      "case_count": 24,
+      "median_latency_delta_s": 3.468917599,
+      "faster": 0,
+      "median_throughput_ratio": 1.640692023384331
+    },
+    "L3-F": {
+      "matched_n": 24,
+      "joint_correct": 20,
+      "case_count": 24,
+      "median_latency_delta_s": 0.0916843344999998,
+      "faster": 5,
+      "median_throughput_ratio": 1.5240284302197997
+    },
+    "L3-L1": {
+      "matched_n": 24,
+      "joint_correct": 20,
+      "case_count": 24,
+      "median_latency_delta_s": -3.3820304510000003,
+      "faster": 20,
+      "median_throughput_ratio": 0.925549624992092
+    }
+  },
+  "warnings": [
+    "Warm foreground Pod; cold allocation latency is excluded",
+    "Background rate over actual logged ~19s verified bins, which can extend beyond answer; comparisons use same window",
+    "L3 caps whole QEMU, F/L1 target guest container",
+    "Accuracy evaluated on every attempt; pair time among jointly correct only"
+  ],
+  "complete": true
+}

@@ -1,0 +1,3807 @@
+{
+  "steps": [
+    {
+      "command": "3",
+      "host_send_ns": 229681977934501,
+      "host_done_ns": 229682137230023,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 303793344198,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 303793349550,
+        "preceding_sample_ns": 303943165882,
+        "ack_ns": 303915872744,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1048",
+          "generation": 2,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 303951458502,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 303951458502,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 303908419871,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 303916783696,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 303943165882,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 303951458502,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 303951475645
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229684015574116,
+      "host_done_ns": 229684239624621,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 305830477833,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 305830480549,
+        "preceding_sample_ns": 306045354342,
+        "ack_ns": 306032529985,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1055",
+          "generation": 3,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 306053637200,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 306053637200,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 306045354342,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 306053637200,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 306053652601
+      }
+    },
+    {
+      "command": "3",
+      "host_send_ns": 229685972496803,
+      "host_done_ns": 229686117809541,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 307787532613,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 307787535966,
+        "preceding_sample_ns": 307916562733,
+        "ack_ns": 307910983533,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1061",
+          "generation": 4,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 307924852661,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 307924852661,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 307890982934,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 307916562733,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 307916562733,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 307924852661,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 307924867953
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229687968225992,
+      "host_done_ns": 229688155668257,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 309783037039,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 309783040571,
+        "preceding_sample_ns": 309961470672,
+        "ack_ns": 309952868682,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1069",
+          "generation": 5,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 309969763673,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 309969763673,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 309961470672,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 309969763673,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 309969780975
+      }
+    },
+    {
+      "command": "3",
+      "host_send_ns": 229689863963618,
+      "host_done_ns": 229689987243663,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 311678799371,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 311678803032,
+        "preceding_sample_ns": 311792934452,
+        "ack_ns": 311789504078,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1075",
+          "generation": 6,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 311801202245,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 311801202245,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 311783102939,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 311792934452,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 311792934452,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 311801202245,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 311801216453
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229691844349816,
+      "host_done_ns": 229692117287857,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 313658392369,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000193"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 313658395622,
+        "preceding_sample_ns": 313922832107,
+        "ack_ns": 313854348549,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000193",
+          "rv": "1083",
+          "generation": 7,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:50:22Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 313931087236,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 313931087236,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 313922832107,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 313931087236,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 313931102101
+      }
+    }
+  ],
+  "plateaus": [
+    {
+      "target": "3",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229682137620589,
+        "host_done_ns": 229682330815393,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1050",
+            "generation": 2,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:28Z",
+                "lastTransitionTime": "2026-12-02T18:50:28Z",
+                "observedGeneration": 2,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 304144144153,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 2461840,
+                "user_usec": 2143724,
+                "system_usec": 318115,
+                "nr_periods": 55,
+                "nr_throttled": 35,
+                "throttled_usec": 6753150,
+                "nr_bursts": 0,
+                "burst_usec": 0
+              },
+              "memory_current": 17592320,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 304144350470,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 304144551714,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 2438525,
+                  "user_usec": 2128872,
+                  "system_usec": 309653,
+                  "nr_periods": 52,
+                  "nr_throttled": 33,
+                  "throttled_usec": 6841929,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 17354752,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8669"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 304144828282,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229683830913029,
+        "host_done_ns": 229684015564478,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1053",
+            "generation": 2,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 305829002276,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 7289181,
+                "user_usec": 6884540,
+                "system_usec": 404641,
+                "nr_periods": 72,
+                "nr_throttled": 37,
+                "throttled_usec": 6757800,
+                "nr_bursts": 0,
+                "burst_usec": 0
+              },
+              "memory_current": 18911232,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 305829215051,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 305829400872,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 7265866,
+                  "user_usec": 6869355,
+                  "system_usec": 396511,
+                  "nr_periods": 69,
+                  "nr_throttled": 36,
+                  "throttled_usec": 6846587,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 18673664,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8712"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 305829705548,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "verified_chunks_s": 1386.875,
+      "whole_bin_seconds": 1.6,
+      "observed_cores": 2.8651320453051583
+    },
+    {
+      "target": "500m",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229684240096276,
+        "host_done_ns": 229684364678069,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1057",
+            "generation": 3,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:30Z",
+                "lastTransitionTime": "2026-12-02T18:50:30Z",
+                "observedGeneration": 3,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 306178129272,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 7907421,
+                "user_usec": 7488417,
+                "system_usec": 419004,
+                "nr_periods": 75,
+                "nr_throttled": 37,
+                "throttled_usec": 6757800,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 12361728,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 306178336535,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 306178521053,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 7884106,
+                  "user_usec": 7473198,
+                  "system_usec": 410908,
+                  "nr_periods": 72,
+                  "nr_throttled": 37,
+                  "throttled_usec": 6917677,
+                  "nr_bursts": 1,
+                  "burst_usec": 50056
+                },
+                "memory_current": 12124160,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 306178818854,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229685864765578,
+        "host_done_ns": 229685972478085,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1059",
+            "generation": 3,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 307785856569,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 8705690,
+                "user_usec": 8244651,
+                "system_usec": 461038,
+                "nr_periods": 91,
+                "nr_throttled": 51,
+                "throttled_usec": 8454392,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 17608704,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 307786058638,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 307786236411,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 8682375,
+                  "user_usec": 8229470,
+                  "system_usec": 452905,
+                  "nr_periods": 88,
+                  "nr_throttled": 53,
+                  "throttled_usec": 10789592,
+                  "nr_bursts": 1,
+                  "burst_usec": 50056
+                },
+                "memory_current": 17371136,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8785"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 307786504344,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "verified_chunks_s": 231.61290322580643,
+      "whole_bin_seconds": 1.55,
+      "observed_cores": 0.4965201508300322
+    },
+    {
+      "target": "3",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229686118270370,
+        "host_done_ns": 229686297946781,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1063",
+            "generation": 4,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:32Z",
+                "lastTransitionTime": "2026-12-02T18:50:32Z",
+                "observedGeneration": 4,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 308111056758,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 9206318,
+                "user_usec": 8719148,
+                "system_usec": 487170,
+                "nr_periods": 95,
+                "nr_throttled": 52,
+                "throttled_usec": 8614032,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 20733952,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 308111271632,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 308111478327,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 9183003,
+                  "user_usec": 8703943,
+                  "system_usec": 479060,
+                  "nr_periods": 92,
+                  "nr_throttled": 55,
+                  "throttled_usec": 11290461,
+                  "nr_bursts": 1,
+                  "burst_usec": 50056
+                },
+                "memory_current": 20496384,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8851"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 308111758040,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229687798046722,
+        "host_done_ns": 229687968218030,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1066",
+            "generation": 4,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 309781600190,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 14007930,
+                "user_usec": 13425697,
+                "system_usec": 582233,
+                "nr_periods": 111,
+                "nr_throttled": 52,
+                "throttled_usec": 8614032,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 18538496,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 309781819133,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 309782003104,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 13984615,
+                  "user_usec": 13410452,
+                  "system_usec": 574163,
+                  "nr_periods": 108,
+                  "nr_throttled": 55,
+                  "throttled_usec": 11290461,
+                  "nr_bursts": 1,
+                  "burst_usec": 50056
+                },
+                "memory_current": 18300928,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8893"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 309782283076,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "verified_chunks_s": 1387.5,
+      "whole_bin_seconds": 1.6,
+      "observed_cores": 2.874281451187077
+    },
+    {
+      "target": "500m",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229688156271357,
+        "host_done_ns": 229688267550574,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1071",
+            "generation": 5,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:34Z",
+                "lastTransitionTime": "2026-12-02T18:50:34Z",
+                "observedGeneration": 5,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 310080970431,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 14534144,
+                "user_usec": 13930304,
+                "system_usec": 603839,
+                "nr_periods": 114,
+                "nr_throttled": 52,
+                "throttled_usec": 8614032,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 12406784,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 310081175594,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 310081359595,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 14510829,
+                  "user_usec": 13915034,
+                  "system_usec": 595795,
+                  "nr_periods": 111,
+                  "nr_throttled": 56,
+                  "throttled_usec": 11305463,
+                  "nr_bursts": 2,
+                  "burst_usec": 148919
+                },
+                "memory_current": 12169216,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 310081679134,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229689767636197,
+        "host_done_ns": 229689863957402,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1073",
+            "generation": 5,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 311677244780,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 15327195,
+                "user_usec": 14701803,
+                "system_usec": 625392,
+                "nr_periods": 130,
+                "nr_throttled": 68,
+                "throttled_usec": 11059110,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 19025920,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 311677450023,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 311677751433,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 15303881,
+                  "user_usec": 14686551,
+                  "system_usec": 617329,
+                  "nr_periods": 127,
+                  "nr_throttled": 72,
+                  "throttled_usec": 15278118,
+                  "nr_bursts": 2,
+                  "burst_usec": 148919
+                },
+                "memory_current": 18788352,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "8961"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 311678035066,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "verified_chunks_s": 238.70967741935482,
+      "whole_bin_seconds": 1.55,
+      "observed_cores": 0.4968137215866519
+    },
+    {
+      "target": "3",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229689987849837,
+        "host_done_ns": 229690188755877,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1077",
+            "generation": 6,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:36Z",
+                "lastTransitionTime": "2026-12-02T18:50:36Z",
+                "observedGeneration": 6,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 312001371286,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 15857929,
+                "user_usec": 15194427,
+                "system_usec": 663501,
+                "nr_periods": 134,
+                "nr_throttled": 69,
+                "throttled_usec": 11275011,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 16109568,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 312001581205,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 312001824882,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 15834614,
+                  "user_usec": 15179163,
+                  "system_usec": 655450,
+                  "nr_periods": 131,
+                  "nr_throttled": 73,
+                  "throttled_usec": 15759203,
+                  "nr_bursts": 2,
+                  "burst_usec": 148919
+                },
+                "memory_current": 15872000,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "9028"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 312002129876,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229691688839614,
+        "host_done_ns": 229691844341155,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1081",
+            "generation": 6,
+            "desired": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 313656635572,
+              "weight": 10,
+              "max": "300000 100000",
+              "stat": {
+                "usage_usec": 20572056,
+                "user_usec": 19810053,
+                "system_usec": 762002,
+                "nr_periods": 150,
+                "nr_throttled": 70,
+                "throttled_usec": 11279772,
+                "nr_bursts": 1,
+                "burst_usec": 1785
+              },
+              "memory_current": 20287488,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 313656868434,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 313657058236,
+                "weight": 35,
+                "max": "300000 100000",
+                "stat": {
+                  "usage_usec": 20549099,
+                  "user_usec": 19795114,
+                  "system_usec": 753984,
+                  "nr_periods": 147,
+                  "nr_throttled": 75,
+                  "throttled_usec": 15766280,
+                  "nr_bursts": 2,
+                  "burst_usec": 148919
+                },
+                "memory_current": 20049920,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "9068"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 313657343222,
+            "quotas": [
+              "300000 100000",
+              "300000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 3.0
+          }
+        }
+      },
+      "verified_chunks_s": 1371.25,
+      "whole_bin_seconds": 1.6,
+      "observed_cores": 2.8479603165920055
+    },
+    {
+      "target": "500m",
+      "begin": {
+        "command": "identity",
+        "host_send_ns": 229692118211680,
+        "host_done_ns": 229692230568166,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1085",
+            "generation": 7,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "3",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": [
+              {
+                "lastProbeTime": "2026-12-02T18:50:38Z",
+                "lastTransitionTime": "2026-12-02T18:50:38Z",
+                "observedGeneration": 7,
+                "status": "True",
+                "type": "PodResizeInProgress"
+              }
+            ]
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 314043684858,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 21319483,
+                "user_usec": 20538852,
+                "system_usec": 780631,
+                "nr_periods": 154,
+                "nr_throttled": 70,
+                "throttled_usec": 11279772,
+                "nr_bursts": 2,
+                "burst_usec": 39136
+              },
+              "memory_current": 12460032,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 314043920824,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 314044135246,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 21296168,
+                  "user_usec": 20523138,
+                  "system_usec": 773029,
+                  "nr_periods": 151,
+                  "nr_throttled": 76,
+                  "throttled_usec": 15912470,
+                  "nr_bursts": 3,
+                  "burst_usec": 169258
+                },
+                "memory_current": 12222464,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 314044525983,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "end": {
+        "command": "identity",
+        "host_send_ns": 229693730659796,
+        "host_done_ns": 229693837851339,
+        "data": {
+          "pod": {
+            "uid": "00000000-0000-4000-8000-000000000193",
+            "rv": "1088",
+            "generation": 7,
+            "desired": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "status_resources": {
+              "limits": {
+                "cpu": "500m",
+                "memory": "256Mi"
+              },
+              "requests": {
+                "cpu": "250m",
+                "memory": "64Mi"
+              }
+            },
+            "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+            "restarts": 0,
+            "started_at": "2026-12-02T18:50:22Z",
+            "qos": "Burstable",
+            "resize_conditions": []
+          },
+          "cgroup": {
+            "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+            "pod": {
+              "guest_ns": 315650992673,
+              "weight": 10,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 22122235,
+                "user_usec": 21308228,
+                "system_usec": 814006,
+                "nr_periods": 170,
+                "nr_throttled": 85,
+                "throttled_usec": 13080731,
+                "nr_bursts": 2,
+                "burst_usec": 39136
+              },
+              "memory_current": 19898368,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "children": {
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+                "guest_ns": 315651201955,
+                "weight": 1,
+                "max": "max 100000",
+                "stat": {
+                  "usage_usec": 23314,
+                  "user_usec": 16794,
+                  "system_usec": 6519,
+                  "nr_periods": 0,
+                  "nr_throttled": 0,
+                  "throttled_usec": 0,
+                  "nr_bursts": 0,
+                  "burst_usec": 0
+                },
+                "memory_current": 217088,
+                "memory_max": "max",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              },
+              "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+                "guest_ns": 315651422490,
+                "weight": 35,
+                "max": "50000 100000",
+                "stat": {
+                  "usage_usec": 22098920,
+                  "user_usec": 21292950,
+                  "system_usec": 805970,
+                  "nr_periods": 167,
+                  "nr_throttled": 92,
+                  "throttled_usec": 19890580,
+                  "nr_bursts": 3,
+                  "burst_usec": 169258
+                },
+                "memory_current": 19660800,
+                "memory_max": "268435456",
+                "memory_events": {
+                  "low": 0,
+                  "high": 0,
+                  "max": 0,
+                  "oom": 0,
+                  "oom_kill": 0,
+                  "oom_group_kill": 0
+                },
+                "cpus_effective": "0-2"
+              }
+            }
+          },
+          "pids": [
+            "8383",
+            "9135"
+          ],
+          "worker": {
+            "pid": 1,
+            "start_tick": 29801
+          },
+          "sample": {
+            "guest_ns": 315651700402,
+            "quotas": [
+              "50000 100000",
+              "50000 100000",
+              "max 100000",
+              "max 100000"
+            ],
+            "effective_cores": 0.5
+          }
+        }
+      },
+      "verified_chunks_s": 227.74193548387098,
+      "whole_bin_seconds": 1.55,
+      "observed_cores": 0.4994388707056713
+    }
+  ],
+  "hello": {
+    "ready": true,
+    "chain": [
+      "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice/cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope",
+      "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+      "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice",
+      "/sys/fs/cgroup/kubepods.slice"
+    ],
+    "identity": {
+      "pod": {
+        "uid": "00000000-0000-4000-8000-000000000193",
+        "rv": "1042",
+        "generation": 1,
+        "desired": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "256Mi"
+          },
+          "requests": {
+            "cpu": "250m",
+            "memory": "64Mi"
+          }
+        },
+        "status_resources": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "256Mi"
+          },
+          "requests": {
+            "cpu": "250m",
+            "memory": "64Mi"
+          }
+        },
+        "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+        "restarts": 0,
+        "started_at": "2026-12-02T18:50:22Z",
+        "qos": "Burstable",
+        "resize_conditions": []
+      },
+      "cgroup": {
+        "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+        "pod": {
+          "guest_ns": 299722610632,
+          "weight": 10,
+          "max": "50000 100000",
+          "stat": {
+            "usage_usec": 581568,
+            "user_usec": 411484,
+            "system_usec": 170084,
+            "nr_periods": 20,
+            "nr_throttled": 7,
+            "throttled_usec": 372642,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current": 20602880,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "children": {
+          "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+            "guest_ns": 299722933007,
+            "weight": 1,
+            "max": "max 100000",
+            "stat": {
+              "usage_usec": 23314,
+              "user_usec": 16794,
+              "system_usec": 6519,
+              "nr_periods": 0,
+              "nr_throttled": 0,
+              "throttled_usec": 0,
+              "nr_bursts": 0,
+              "burst_usec": 0
+            },
+            "memory_current": 217088,
+            "memory_max": "max",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          },
+          "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+            "guest_ns": 299723223684,
+            "weight": 35,
+            "max": "50000 100000",
+            "stat": {
+              "usage_usec": 558253,
+              "user_usec": 397103,
+              "system_usec": 161150,
+              "nr_periods": 17,
+              "nr_throttled": 5,
+              "throttled_usec": 296627,
+              "nr_bursts": 0,
+              "burst_usec": 0
+            },
+            "memory_current": 21082112,
+            "memory_max": "268435456",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          }
+        }
+      },
+      "pids": [
+        "8383",
+        "8533"
+      ],
+      "worker": {
+        "pid": 1,
+        "start_tick": 29801
+      },
+      "sample": {
+        "guest_ns": 299723551362,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    }
+  },
+  "final_identity": {
+    "command": "identity",
+    "host_send_ns": 229693837859161,
+    "host_done_ns": 229693939663239,
+    "data": {
+      "pod": {
+        "uid": "00000000-0000-4000-8000-000000000193",
+        "rv": "1088",
+        "generation": 7,
+        "desired": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "256Mi"
+          },
+          "requests": {
+            "cpu": "250m",
+            "memory": "64Mi"
+          }
+        },
+        "status_resources": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "256Mi"
+          },
+          "requests": {
+            "cpu": "250m",
+            "memory": "64Mi"
+          }
+        },
+        "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+        "restarts": 0,
+        "started_at": "2026-12-02T18:50:22Z",
+        "qos": "Burstable",
+        "resize_conditions": []
+      },
+      "cgroup": {
+        "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+        "pod": {
+          "guest_ns": 315752847782,
+          "weight": 10,
+          "max": "50000 100000",
+          "stat": {
+            "usage_usec": 22169087,
+            "user_usec": 21351149,
+            "system_usec": 817938,
+            "nr_periods": 171,
+            "nr_throttled": 86,
+            "throttled_usec": 13326603,
+            "nr_bursts": 2,
+            "burst_usec": 39136
+          },
+          "memory_current": 21553152,
+          "memory_max": "268435456",
+          "memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "cpus_effective": "0-2"
+        },
+        "children": {
+          "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+            "guest_ns": 315753053801,
+            "weight": 1,
+            "max": "max 100000",
+            "stat": {
+              "usage_usec": 23314,
+              "user_usec": 16794,
+              "system_usec": 6519,
+              "nr_periods": 0,
+              "nr_throttled": 0,
+              "throttled_usec": 0,
+              "nr_bursts": 0,
+              "burst_usec": 0
+            },
+            "memory_current": 217088,
+            "memory_max": "max",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          },
+          "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+            "guest_ns": 315753276508,
+            "weight": 35,
+            "max": "50000 100000",
+            "stat": {
+              "usage_usec": 22145772,
+              "user_usec": 21335871,
+              "system_usec": 809901,
+              "nr_periods": 168,
+              "nr_throttled": 93,
+              "throttled_usec": 20136448,
+              "nr_bursts": 3,
+              "burst_usec": 169258
+            },
+            "memory_current": 21315584,
+            "memory_max": "268435456",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          }
+        }
+      },
+      "pids": [
+        "8383",
+        "9135"
+      ],
+      "worker": {
+        "pid": 1,
+        "start_tick": 29801
+      },
+      "sample": {
+        "guest_ns": 315753577194,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    }
+  },
+  "window": {
+    "planned_host_gate": 229680476799026,
+    "guest_bg_start": 301291721001,
+    "guest_gate": 302291721001,
+    "guest_end": 338291721001,
+    "clock_before": {
+      "host_send": 229677176548008,
+      "guest": 298991587565,
+      "host_receive": 229677176783172,
+      "rtt_ns": 235164,
+      "offset_ns": -229378185078025
+    },
+    "bg_spec": {
+      "uid": "00000000-0000-4000-8000-000000000193",
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "256Mi"
+        },
+        "requests": {
+          "cpu": "250m",
+          "memory": "64Mi"
+        }
+      },
+      "image_id": "docker.io/library/python@sha256:769f2b47fc4722cc68ce31b9629672b2253919ce8286197c9d4fec7bf44c9ae5",
+      "container_id": "000000000000000000000000000000000000000000000000000000000000012d",
+      "qos": "Burstable"
+    },
+    "seconds": 36,
+    "meter": {
+      "start": {
+        "guest_ns": 302292061486,
+        "guest_cpu_ticks": [
+          7246,
+          0,
+          2569,
+          79652,
+          192,
+          0,
+          446,
+          52
+        ],
+        "cgroup": {
+          "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+          "pod": {
+            "guest_ns": 302292973625,
+            "weight": 10,
+            "max": "50000 100000",
+            "stat": {
+              "usage_usec": 1269601,
+              "user_usec": 1048567,
+              "system_usec": 221033,
+              "nr_periods": 36,
+              "nr_throttled": 18,
+              "throttled_usec": 2698200,
+              "nr_bursts": 0,
+              "burst_usec": 0
+            },
+            "memory_current": 16822272,
+            "memory_max": "268435456",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          },
+          "children": {
+            "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+              "guest_ns": 302293208477,
+              "weight": 1,
+              "max": "max 100000",
+              "stat": {
+                "usage_usec": 23314,
+                "user_usec": 16794,
+                "system_usec": 6519,
+                "nr_periods": 0,
+                "nr_throttled": 0,
+                "throttled_usec": 0,
+                "nr_bursts": 0,
+                "burst_usec": 0
+              },
+              "memory_current": 217088,
+              "memory_max": "max",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+              "guest_ns": 302293395433,
+              "weight": 35,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 1246286,
+                "user_usec": 1033844,
+                "system_usec": 212441,
+                "nr_periods": 33,
+                "nr_throttled": 16,
+                "throttled_usec": 2622139,
+                "nr_bursts": 0,
+                "burst_usec": 0
+              },
+              "memory_current": 16584704,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            }
+          }
+        }
+      },
+      "end": {
+        "guest_ns": 338291954112,
+        "guest_cpu_ticks": [
+          10570,
+          0,
+          2829,
+          86749,
+          194,
+          0,
+          474,
+          54
+        ],
+        "cgroup": {
+          "path": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod00000000_0000_4000_8000_000000000193.slice",
+          "pod": {
+            "guest_ns": 338292780848,
+            "weight": 10,
+            "max": "50000 100000",
+            "stat": {
+              "usage_usec": 33417512,
+              "user_usec": 31935445,
+              "system_usec": 1482067,
+              "nr_periods": 396,
+              "nr_throttled": 309,
+              "throttled_usec": 53041147,
+              "nr_bursts": 2,
+              "burst_usec": 39136
+            },
+            "memory_current": 17981440,
+            "memory_max": "268435456",
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "cpus_effective": "0-2"
+          },
+          "children": {
+            "cri-containerd-000000000000000000000000000000000000000000000000000000000000012e.scope": {
+              "guest_ns": 338293034891,
+              "weight": 1,
+              "max": "max 100000",
+              "stat": {
+                "usage_usec": 23314,
+                "user_usec": 16794,
+                "system_usec": 6519,
+                "nr_periods": 0,
+                "nr_throttled": 0,
+                "throttled_usec": 0,
+                "nr_bursts": 0,
+                "burst_usec": 0
+              },
+              "memory_current": 217088,
+              "memory_max": "max",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            },
+            "cri-containerd-000000000000000000000000000000000000000000000000000000000000012d.scope": {
+              "guest_ns": 338293247238,
+              "weight": 35,
+              "max": "50000 100000",
+              "stat": {
+                "usage_usec": 33394197,
+                "user_usec": 31920308,
+                "system_usec": 1473889,
+                "nr_periods": 393,
+                "nr_throttled": 318,
+                "throttled_usec": 74776758,
+                "nr_bursts": 3,
+                "burst_usec": 169258
+              },
+              "memory_current": 17743872,
+              "memory_max": "268435456",
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "cpus_effective": "0-2"
+            }
+          }
+        }
+      }
+    },
+    "clock_after": {
+      "host_send": 229716488121994,
+      "guest": 338301789758,
+      "host_receive": 229716488379717,
+      "rtt_ns": 257723,
+      "offset_ns": -229378186461097
+    },
+    "background": {
+      "start_ns": 301291721001,
+      "stop_ns": 338291721001,
+      "bin_ns": 50000000,
+      "chunk_bytes": 4194304,
+      "workers": 3,
+      "bins": [
+        41,
+        0,
+        24,
+        0,
+        24,
+        0,
+        27,
+        0,
+        19,
+        0,
+        16,
+        0,
+        20,
+        0,
+        23,
+        0,
+        18,
+        0,
+        25,
+        0,
+        21,
+        0,
+        18,
+        0,
+        22,
+        0,
+        23,
+        0,
+        21,
+        0,
+        20,
+        0,
+        22,
+        0,
+        26,
+        0,
+        25,
+        0,
+        23,
+        0,
+        18,
+        0,
+        18,
+        0,
+        14,
+        0,
+        17,
+        0,
+        16,
+        0,
+        17,
+        0,
+        19,
+        28,
+        36,
+        26,
+        30,
+        49,
+        71,
+        75,
+        76,
+        77,
+        76,
+        77,
+        63,
+        64,
+        63,
+        57,
+        49,
+        61,
+        76,
+        76,
+        74,
+        76,
+        75,
+        77,
+        76,
+        77,
+        76,
+        78,
+        78,
+        77,
+        76,
+        76,
+        69,
+        65,
+        64,
+        49,
+        48,
+        47,
+        44,
+        54,
+        68,
+        61,
+        46,
+        38,
+        26,
+        0,
+        26,
+        0,
+        27,
+        0,
+        24,
+        0,
+        26,
+        0,
+        24,
+        0,
+        21,
+        0,
+        21,
+        0,
+        24,
+        0,
+        20,
+        0,
+        21,
+        0,
+        19,
+        0,
+        24,
+        0,
+        21,
+        0,
+        19,
+        0,
+        23,
+        0,
+        19,
+        0,
+        20,
+        0,
+        42,
+        52,
+        43,
+        45,
+        55,
+        65,
+        52,
+        77,
+        76,
+        76,
+        76,
+        78,
+        62,
+        61,
+        51,
+        49,
+        69,
+        77,
+        76,
+        77,
+        74,
+        78,
+        79,
+        77,
+        77,
+        77,
+        75,
+        77,
+        77,
+        77,
+        76,
+        77,
+        69,
+        61,
+        54,
+        48,
+        45,
+        45,
+        51,
+        62,
+        56,
+        42,
+        34,
+        0,
+        24,
+        0,
+        24,
+        0,
+        28,
+        0,
+        25,
+        0,
+        25,
+        0,
+        24,
+        0,
+        28,
+        0,
+        19,
+        0,
+        22,
+        0,
+        21,
+        0,
+        19,
+        0,
+        25,
+        0,
+        24,
+        0,
+        19,
+        0,
+        21,
+        0,
+        22,
+        0,
+        20,
+        0,
+        47,
+        49,
+        46,
+        49,
+        59,
+        61,
+        64,
+        54,
+        77,
+        75,
+        76,
+        77,
+        75,
+        77,
+        64,
+        57,
+        57,
+        63,
+        60,
+        50,
+        77,
+        78,
+        71,
+        77,
+        76,
+        76,
+        76,
+        77,
+        76,
+        76,
+        77,
+        77,
+        77,
+        79,
+        48,
+        43,
+        46,
+        39,
+        39,
+        62,
+        60,
+        60,
+        67,
+        11,
+        24,
+        0,
+        28,
+        0,
+        25,
+        0,
+        26,
+        0,
+        23,
+        0,
+        27,
+        0,
+        26,
+        0,
+        23,
+        0,
+        23,
+        0,
+        23,
+        0,
+        22,
+        0,
+        18,
+        0,
+        16,
+        0,
+        21,
+        0,
+        18,
+        0,
+        18,
+        0,
+        16,
+        0,
+        17,
+        0,
+        24,
+        0,
+        24,
+        0,
+        23,
+        0,
+        18,
+        0,
+        24,
+        0,
+        20,
+        0,
+        21,
+        0,
+        17,
+        0,
+        16,
+        0,
+        19,
+        0,
+        17,
+        0,
+        20,
+        0,
+        13,
+        0,
+        28,
+        0,
+        25,
+        0,
+        19,
+        0,
+        21,
+        0,
+        18,
+        0,
+        19,
+        0,
+        18,
+        0,
+        17,
+        0,
+        17,
+        0,
+        19,
+        0,
+        18,
+        0,
+        16,
+        0,
+        22,
+        0,
+        26,
+        0,
+        26,
+        0,
+        24,
+        0,
+        22,
+        0,
+        22,
+        0,
+        19,
+        0,
+        24,
+        0,
+        20,
+        0,
+        23,
+        0,
+        21,
+        0,
+        22,
+        0,
+        19,
+        0,
+        25,
+        0,
+        22,
+        0,
+        23,
+        0,
+        24,
+        0,
+        25,
+        0,
+        24,
+        0,
+        25,
+        0,
+        19,
+        0,
+        19,
+        0,
+        25,
+        0,
+        18,
+        0,
+        26,
+        0,
+        20,
+        0,
+        21,
+        0,
+        21,
+        0,
+        20,
+        0,
+        22,
+        0,
+        21,
+        0,
+        24,
+        0,
+        23,
+        0,
+        26,
+        0,
+        26,
+        0,
+        18,
+        0,
+        23,
+        0,
+        22,
+        0,
+        20,
+        0,
+        21,
+        0,
+        23,
+        0,
+        24,
+        0,
+        24,
+        0,
+        21,
+        0,
+        24,
+        0,
+        20,
+        0,
+        20,
+        0,
+        26,
+        0,
+        25,
+        0,
+        23,
+        0,
+        22,
+        0,
+        22,
+        0,
+        20,
+        0,
+        22,
+        0,
+        21,
+        0,
+        23,
+        0,
+        19,
+        0,
+        26,
+        0,
+        20,
+        0,
+        23,
+        0,
+        21,
+        0,
+        23,
+        0,
+        25,
+        0,
+        22,
+        0,
+        20,
+        0,
+        20,
+        0,
+        20,
+        0,
+        18,
+        0,
+        20,
+        0,
+        20,
+        0,
+        12,
+        0,
+        19,
+        0,
+        16,
+        0,
+        24,
+        0,
+        25,
+        0,
+        22,
+        0,
+        23,
+        0,
+        19,
+        0,
+        23,
+        0,
+        20,
+        0,
+        22,
+        0,
+        20,
+        0,
+        23,
+        0,
+        21,
+        0,
+        19,
+        0,
+        23,
+        0,
+        22,
+        0,
+        22,
+        0,
+        26,
+        0,
+        24,
+        0,
+        24,
+        0,
+        22,
+        0,
+        21,
+        0,
+        21,
+        0,
+        24,
+        0,
+        23,
+        0,
+        23,
+        0,
+        23,
+        0,
+        25,
+        0,
+        19,
+        0,
+        22,
+        0,
+        23,
+        0,
+        22,
+        0,
+        28,
+        0,
+        26,
+        0,
+        23,
+        0,
+        21,
+        0,
+        24,
+        0,
+        18,
+        0,
+        23,
+        0,
+        21,
+        0,
+        21,
+        0,
+        20,
+        0,
+        21,
+        0,
+        21,
+        0,
+        23,
+        0,
+        16,
+        0,
+        18,
+        0,
+        22,
+        0,
+        24,
+        0,
+        17,
+        0,
+        27,
+        0,
+        20,
+        0,
+        22,
+        0,
+        22,
+        0,
+        23,
+        0,
+        20,
+        0,
+        19,
+        0,
+        23,
+        0,
+        19,
+        0,
+        24,
+        0,
+        19,
+        0,
+        24,
+        0,
+        24,
+        0,
+        25,
+        0,
+        23,
+        0,
+        22,
+        0,
+        19,
+        0,
+        22,
+        0,
+        21,
+        0,
+        21,
+        0,
+        27,
+        0,
+        17,
+        0,
+        20,
+        0,
+        18,
+        0,
+        16,
+        0,
+        18,
+        0,
+        20,
+        0,
+        25,
+        0,
+        18,
+        0,
+        23,
+        0,
+        21,
+        0,
+        22,
+        0,
+        20,
+        0,
+        22,
+        0,
+        22,
+        0,
+        21,
+        0,
+        24,
+        0,
+        19,
+        0,
+        16,
+        0,
+        18,
+        0,
+        25,
+        0,
+        26,
+        0,
+        23,
+        0,
+        21,
+        0,
+        23,
+        0,
+        20,
+        0,
+        23,
+        0,
+        23,
+        0,
+        13,
+        0,
+        19,
+        0,
+        17,
+        0,
+        17,
+        0,
+        15,
+        0,
+        15,
+        0,
+        21,
+        0,
+        24,
+        0,
+        21,
+        0,
+        16,
+        0,
+        21,
+        0,
+        16,
+        0,
+        17,
+        0,
+        18,
+        0,
+        17,
+        0,
+        21,
+        0,
+        21,
+        0,
+        25,
+        0,
+        25,
+        0,
+        22,
+        0,
+        19,
+        0,
+        19,
+        0,
+        21,
+        0,
+        16,
+        0,
+        18,
+        0,
+        18,
+        0,
+        19,
+        0,
+        16,
+        0,
+        21,
+        0,
+        22,
+        0,
+        21,
+        0
+      ],
+      "wrong": 0,
+      "before": {
+        "guest_ns": 299441138227,
+        "weight": 35,
+        "max": "50000 100000",
+        "stat": {
+          "usage_usec": 434951,
+          "user_usec": 317447,
+          "system_usec": 117504,
+          "nr_periods": 14,
+          "nr_throttled": 3,
+          "throttled_usec": 200650,
+          "nr_bursts": 0,
+          "burst_usec": 0
+        },
+        "memory_current": 12296192,
+        "memory_max": "268435456",
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "cpus_effective": "0-2"
+      },
+      "after": {
+        "guest_ns": 338304476200,
+        "weight": 35,
+        "max": "50000 100000",
+        "stat": {
+          "usage_usec": 33400017,
+          "user_usec": 31926049,
+          "system_usec": 1473968,
+          "nr_periods": 394,
+          "nr_throttled": 319,
+          "throttled_usec": 75025757,
+          "nr_bursts": 3,
+          "burst_usec": 169258
+        },
+        "memory_current": 14880768,
+        "memory_max": "268435456",
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "cpus_effective": "0-2"
+      },
+      "sha256": "2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "model": {
+    "B": {
+      "scored": 24,
+      "correct": 20,
+      "exact_expected_sql": 24
+    },
+    "C": {
+      "scored": 24,
+      "correct": 20,
+      "exact_expected_sql": 24
+    }
+  },
+  "paired_sql_metrics_only_same_exact_tool": {
+    "query_wall_ms": {
+      "n": 24,
+      "median_C_minus_B": 3.2957254999998895,
+      "C_higher": 12,
+      "C_lower": 12
+    },
+    "foreground_process_cpu_ms": {
+      "n": 24,
+      "median_C_minus_B": 237.71418299999993,
+      "C_higher": 23,
+      "C_lower": 1
+    },
+    "guest_full_vm_steal_ticks": {
+      "n": 24,
+      "median_C_minus_B": 0.0,
+      "C_higher": 3,
+      "C_lower": 2
+    },
+    "host_vcpu_cpu_ms": {
+      "n": 24,
+      "median_C_minus_B": -1.0855990000004567,
+      "C_higher": 12,
+      "C_lower": 12
+    },
+    "host_vcpu_wait_ms": {
+      "n": 24,
+      "median_C_minus_B": 0.030713499999999894,
+      "C_higher": 12,
+      "C_lower": 12
+    }
+  },
+  "paired_end_to_end_only_jointly_correct": {
+    "n": 20,
+    "median_C_minus_B": -3.0471114999995734,
+    "C_higher": 10,
+    "C_lower": 10
+  },
+  "max_bound_ms": {
+    "clock_guard_ms": 2.210296,
+    "host_extra_bracket_ms": 19.656203,
+    "guest_extra_bracket_ms": 27.682802
+  }
+}

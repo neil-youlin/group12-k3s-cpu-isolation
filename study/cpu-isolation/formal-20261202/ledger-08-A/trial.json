@@ -1,0 +1,91 @@
+{
+  "label": "ledger-08-A",
+  "arm": "A",
+  "slots_s": [
+    0,
+    14,
+    28
+  ],
+  "entry": {
+    "block": 8,
+    "workload": "ledger",
+    "variant": "b",
+    "orders": [
+      "PO-208",
+      "PO-315",
+      "PO-104"
+    ],
+    "arms": "DACB"
+  },
+  "before": {
+    "at_ns": 228370056045826,
+    "pods": 0,
+    "sandboxes": 0,
+    "claims": 0
+  },
+  "gates": [
+    228374123441071,
+    228388123448904,
+    228402123441930
+  ],
+  "deadline_s": 30,
+  "window": {
+    "planned_host_gate": 228374123362343,
+    "guest_bg_start": 2251377734442,
+    "guest_gate": 2252377734442,
+    "guest_end": 2295377734442,
+    "clock_before": {
+      "host_send": 228370822569268,
+      "guest": 2249077064641,
+      "host_receive": 228370822815816,
+      "rtt_ns": 246548,
+      "offset_ns": -226121745627901
+    },
+    "bg_spec": null,
+    "seconds": 43,
+    "meter": {
+      "start": {
+        "guest_ns": 2252378014125,
+        "guest_cpu_ticks": [
+          233532,
+          0,
+          26512,
+          409657,
+          349,
+          0,
+          2732,
+          197
+        ],
+        "cgroup": null
+      },
+      "end": {
+        "guest_ns": 2295378005886,
+        "guest_cpu_ticks": [
+          234641,
+          0,
+          26971,
+          420843,
+          355,
+          0,
+          2810,
+          199
+        ],
+        "cgroup": null
+      }
+    },
+    "clock_after": {
+      "host_send": 228417131295946,
+      "guest": 2295384162433,
+      "host_receive": 228417131486969,
+      "rtt_ns": 191023,
+      "offset_ns": -226121747229024
+    },
+    "background": null
+  },
+  "after": {
+    "at_ns": 228417400099116,
+    "pods": 0,
+    "sandboxes": 0,
+    "claims": 0
+  }
+}

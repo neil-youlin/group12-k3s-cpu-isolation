@@ -1,0 +1,847 @@
+{
+  "switches": [
+    {
+      "command": "3",
+      "host_send_ns": 229838024227138,
+      "host_done_ns": 229838151078642,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 459834051648,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 459834054822,
+        "preceding_sample_ns": 459951544389,
+        "ack_ns": 459946067022,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1544",
+          "generation": 2,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 459959834767,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 459959834767,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 459941535476,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 459951544389,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 459951544389,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 459959834767,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 459959852248
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229838524631392,
+      "host_done_ns": 229839009213876,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 460334294029,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 460334298765,
+        "preceding_sample_ns": 460809720216,
+        "ack_ns": 460520779604,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1547",
+          "generation": 3,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": [
+            {
+              "lastProbeTime": "2026-12-02T18:53:04Z",
+              "lastTransitionTime": "2026-12-02T18:53:04Z",
+              "observedGeneration": 2,
+              "status": "True",
+              "type": "PodResizeInProgress"
+            }
+          ]
+        },
+        "first_effective": {
+          "guest_ns": 460817960563,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 460817960563,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 460809720216,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 460817960563,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 460817974821
+      }
+    },
+    {
+      "command": "3",
+      "host_send_ns": 229841682174035,
+      "host_done_ns": 229841992013032,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 463491820551,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 463491825486,
+        "preceding_sample_ns": 463792250064,
+        "ack_ns": 463619229017,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1579",
+          "generation": 4,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 463800570985,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 463800570985,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 463774811427,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 463783784843,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 463792250064,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 463800570985,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 463800587152
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229842192743904,
+      "host_done_ns": 229843007226878,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 464002227696,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 464002232373,
+        "preceding_sample_ns": 464806933668,
+        "ack_ns": 464175852237,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1583",
+          "generation": 5,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": [
+            {
+              "lastProbeTime": "2026-12-02T18:53:08Z",
+              "lastTransitionTime": "2026-12-02T18:53:08Z",
+              "observedGeneration": 4,
+              "status": "True",
+              "type": "PodResizeInProgress"
+            }
+          ]
+        },
+        "first_effective": {
+          "guest_ns": 464815569615,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 464815569615,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 464806933668,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 464815569615,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 464815591821
+      }
+    },
+    {
+      "command": "3",
+      "host_send_ns": 229844403420166,
+      "host_done_ns": 229846018810729,
+      "data": {
+        "target": "3",
+        "before": {
+          "guest_ns": 466213010548,
+          "quotas": [
+            "50000 100000",
+            "50000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "3"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 466213014926,
+        "preceding_sample_ns": 467818655058,
+        "ack_ns": 466316659492,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1590",
+          "generation": 6,
+          "desired": {
+            "limits": {
+              "cpu": "3",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": []
+        },
+        "first_effective": {
+          "guest_ns": 467827239840,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "last_sample": {
+          "guest_ns": 467827239840,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 467785185390,
+              "quotas": [
+                "50000 100000",
+                "50000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 467793577455,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ],
+          [
+            {
+              "guest_ns": 467818655058,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            },
+            {
+              "guest_ns": 467827239840,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            }
+          ]
+        ],
+        "end_ns": 467827258276
+      }
+    },
+    {
+      "command": "500m",
+      "host_send_ns": 229846018874636,
+      "host_done_ns": 229847014885997,
+      "data": {
+        "target": "500m",
+        "before": {
+          "guest_ns": 467828255845,
+          "quotas": [
+            "300000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 3.0
+        },
+        "patch": {
+          "metadata": {
+            "uid": "00000000-0000-4000-8000-000000000194"
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "tools",
+                "resources": {
+                  "limits": {
+                    "cpu": "500m"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "start_ns": 467828260133,
+        "preceding_sample_ns": 468815036759,
+        "ack_ns": 468036697823,
+        "code": 0,
+        "response": {
+          "uid": "00000000-0000-4000-8000-000000000194",
+          "rv": "1595",
+          "generation": 7,
+          "desired": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "status_resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "256Mi"
+            },
+            "requests": {
+              "cpu": "250m",
+              "memory": "64Mi"
+            }
+          },
+          "container_id": "000000000000000000000000000000000000000000000000000000000000012f",
+          "restarts": 0,
+          "started_at": "2026-12-02T18:52:59Z",
+          "qos": "Burstable",
+          "resize_conditions": [
+            {
+              "lastProbeTime": "2026-12-02T18:53:12Z",
+              "lastTransitionTime": "2026-12-02T18:53:12Z",
+              "observedGeneration": 6,
+              "status": "True",
+              "type": "PodResizeInProgress"
+            }
+          ]
+        },
+        "first_effective": {
+          "guest_ns": 468823299132,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "last_sample": {
+          "guest_ns": 468823299132,
+          "quotas": [
+            "50000 100000",
+            "300000 100000",
+            "max 100000",
+            "max 100000"
+          ],
+          "effective_cores": 0.5
+        },
+        "change_brackets": [
+          [
+            {
+              "guest_ns": 468815036759,
+              "quotas": [
+                "300000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 3.0
+            },
+            {
+              "guest_ns": 468823299132,
+              "quotas": [
+                "50000 100000",
+                "300000 100000",
+                "max 100000",
+                "max 100000"
+              ],
+              "effective_cores": 0.5
+            }
+          ]
+        ],
+        "end_ns": 468823314792
+      }
+    }
+  ],
+  "phases": [
+    {
+      "kind": "decision",
+      "begin_ns": 229838023969694,
+      "model_return_ns": 229838524596121,
+      "choice": "read_dispatch",
+      "protect_begin_ns": 229838524616655,
+      "protected_ns": 229839009223794,
+      "end_ns": 229839009226169
+    },
+    {
+      "kind": "decision",
+      "begin_ns": 229841682101677,
+      "model_return_ns": 229842192706956,
+      "choice": "read_west_receipts",
+      "protect_begin_ns": 229842192728678,
+      "protected_ns": 229843007237005,
+      "end_ns": 229843007240358
+    },
+    {
+      "kind": "decision",
+      "begin_ns": 229844403359123,
+      "model_return_ns": 229844905880968,
+      "choice": "finish",
+      "end_ns": 229844905900175
+    },
+    {
+      "kind": "answer",
+      "begin_ns": 229844905910023,
+      "model_return_ns": 229845708891202,
+      "end_ns": 229845708893158
+    }
+  ],
+  "guards": [
+    {
+      "command": "quota",
+      "host_send_ns": 229841159910231,
+      "host_done_ns": 229841160632206,
+      "data": {
+        "guest_ns": 462969533013,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    },
+    {
+      "command": "quota",
+      "host_send_ns": 229843007290785,
+      "host_done_ns": 229843008245549,
+      "data": {
+        "guest_ns": 464816889440,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    }
+  ],
+  "restore": [
+    229845709984047,
+    229847014997258
+  ]
+}

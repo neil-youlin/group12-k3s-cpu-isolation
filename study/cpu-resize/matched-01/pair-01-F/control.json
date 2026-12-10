@@ -1,0 +1,72 @@
+{
+  "switches": [],
+  "phases": [
+    {
+      "kind": "decision",
+      "begin_ns": 229810005708872,
+      "model_return_ns": 229810554016912,
+      "choice": "read_dispatch",
+      "protect_begin_ns": 229810554037027,
+      "protected_ns": 229810554043104,
+      "end_ns": 229810554045478
+    },
+    {
+      "kind": "decision",
+      "begin_ns": 229812570092277,
+      "model_return_ns": 229813059762109,
+      "choice": "read_west_receipts",
+      "protect_begin_ns": 229813059781805,
+      "protected_ns": 229813059784668,
+      "end_ns": 229813059785646
+    },
+    {
+      "kind": "decision",
+      "begin_ns": 229814585780708,
+      "model_return_ns": 229814885177369,
+      "choice": "finish",
+      "end_ns": 229814885197414
+    },
+    {
+      "kind": "answer",
+      "begin_ns": 229814885207262,
+      "model_return_ns": 229815744043377,
+      "end_ns": 229815744045193
+    }
+  ],
+  "guards": [
+    {
+      "command": "quota",
+      "host_send_ns": 229812085571954,
+      "host_done_ns": 229812086341701,
+      "data": {
+        "guest_ns": 433896297301,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    },
+    {
+      "command": "quota",
+      "host_send_ns": 229813059804574,
+      "host_done_ns": 229813060607777,
+      "data": {
+        "guest_ns": 434870547409,
+        "quotas": [
+          "50000 100000",
+          "50000 100000",
+          "max 100000",
+          "max 100000"
+        ],
+        "effective_cores": 0.5
+      }
+    }
+  ],
+  "restore": [
+    229815744991785,
+    229815745010783
+  ]
+}

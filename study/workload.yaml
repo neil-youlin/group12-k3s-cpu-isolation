@@ -1,0 +1,60 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: g12-agent-bench
+---
+apiVersion: extensions.agents.x-k8s.io/v1beta1
+kind: SandboxTemplate
+metadata:
+  name: replay
+  namespace: g12-agent-bench
+spec:
+  podTemplate:
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      terminationGracePeriodSeconds: 1
+      securityContext:
+        runAsUser: 1000
+        runAsNonRoot: true
+        fsGroup: 1000
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+      - name: tools
+        image: docker.io/library/python:g12
+        imagePullPolicy: Never
+        command: ["python", "-u", "-c"]
+        args:
+        - |
+          import hashlib, pathlib, time
+          time.sleep(0.35)
+          pathlib.Path('/work/input').write_bytes(b'group12-synthetic-input\n')
+          pathlib.Path('/work/ready').touch()
+          while True: time.sleep(60)
+        readinessProbe:
+          exec:
+            command: ["python", "-c", "from pathlib import Path; assert Path('/work/ready').exists()"]
+          initialDelaySeconds: 0
+          periodSeconds: 1
+        resources:
+          requests: {cpu: 25m, memory: 32Mi}
+          limits: {cpu: 300m, memory: 96Mi}
+        securityContext:
+          readOnlyRootFilesystem: true
+          allowPrivilegeEscalation: false
+          capabilities: {drop: ["ALL"]}
+        volumeMounts:
+        - {name: work, mountPath: /work}
+      volumes:
+      - name: work
+        emptyDir: {sizeLimit: 2Mi}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: no-network
+  namespace: g12-agent-bench
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]
